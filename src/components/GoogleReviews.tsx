@@ -68,7 +68,7 @@ export default function GoogleReviews() {
               className="border border-vermillion/15 bg-soft-white p-6 sm:p-8 hover:border-vermillion/30 transition-colors"
             >
               <StarRating rating={review.rating} />
-              <p className="mt-4 text-sm italic leading-relaxed text-charcoal-light">
+              <p className="mt-4 text-sm leading-relaxed text-charcoal-light">
                 &ldquo;{review.text}&rdquo;
               </p>
               <div className="mt-5 border-t border-vermillion/15 pt-4 flex items-center justify-between">

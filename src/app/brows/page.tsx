@@ -82,7 +82,7 @@ export default function Home() {
           <>
             {t("hero.title.1")}
             <br />
-            <em className="font-sans italic font-normal text-on-scrim/90">{t("hero.title.2")}</em>
+            <em className="italic font-normal text-on-scrim/90">{t("hero.title.2")}</em>
           </>
         }
         desc={t("hero.desc")}
@@ -207,7 +207,7 @@ export default function Home() {
                     <Star key={i} className="h-3.5 w-3.5" />
                   ))}
                 </div>
-                <blockquote className="mt-4 flex-1 text-sm italic leading-relaxed text-charcoal-light">
+                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-charcoal-light">
                   &ldquo;{item.text}&rdquo;
                 </blockquote>
                 <div className="mt-6 flex items-center gap-3 border-t border-vermillion/15 pt-5">

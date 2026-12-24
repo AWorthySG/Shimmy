@@ -118,7 +118,7 @@ export default function AvailabilityPage() {
 
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
             {t("cta.title.1")}{" "}
-            <span className="text-vermillion italic">{t("cta.title.2")}</span>?
+            <span className="text-vermillion">{t("cta.title.2")}</span>?
           </h2>
           <p className="mx-auto mt-3 max-w-md text-sm text-charcoal-light">
             {t("cta.desc")}

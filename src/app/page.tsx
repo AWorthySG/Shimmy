@@ -29,7 +29,7 @@ export default function Home() {
           <>
             {t("home.title.1")}
             <br />
-            <em className="font-sans italic font-normal text-on-scrim/90">{t("home.title.2")}</em>
+            <em className="italic font-normal text-on-scrim/90">{t("home.title.2")}</em>
           </>
         }
         desc={t("home.desc")}
@@ -117,7 +117,7 @@ export default function Home() {
                     </div>
 
                     {/* Quote */}
-                    <p className="mt-4 text-sm italic leading-relaxed text-charcoal-light">
+                    <p className="mt-4 text-sm leading-relaxed text-charcoal-light">
                       &ldquo;{item.text}&rdquo;
                     </p>
 

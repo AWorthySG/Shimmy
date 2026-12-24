@@ -50,7 +50,7 @@ const RULES = [
   },
   {
     id: "small-display-font",
-    why: "Italiana is for headings of text-2xl and up; use Lora (font-sans font-medium) for smaller headings",
+    why: "Newsreader is for headings of text-2xl and up; use Figtree (font-sans font-medium) for smaller headings",
     re: /className=(?:"|\{`)(?=[^"`]*(?<![\w-])font-serif(?![\w-]))(?![^"`]*(?<![\w-])(?:\w+:)?text-[2-9]xl(?=[\s"`]))[^"`]*/g,
     // Brand marks (the Shimmy wordmark and seal) and the intro animations.
     exempt: ["src/components/navbar.tsx", "src/components/footer.tsx", "src/components/brow-intro.tsx", "src/components/nail-intro.tsx"],

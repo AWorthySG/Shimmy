@@ -45,11 +45,12 @@ draws.
 
 | Role | Font | Token | Notes |
 |---|---|---|---|
-| Display | Italiana | `font-serif` / `--font-display` | Page titles and section headings at `text-2xl` and up; never bold |
-| Small headings, card titles | Lora 500 | `font-sans font-medium` | Any heading below `text-2xl` |
-| Body and UI | Lora | `font-sans` / `--font-body` | Default on `body` |
+| Display | Newsreader 400 | `font-serif` / `--font-display` | Page titles and section headings at `text-2xl` and up; never bold |
+| Small headings, card titles | Figtree 500 | `font-sans font-medium` | Any heading below `text-2xl` |
+| Body and UI | Figtree | `font-sans` / `--font-body` | Default on `body` |
 
-Italiana is thin and loses legibility below about 24px, so it is kept for large type. The
+Newsreader is kept for large type, and Figtree carries everything read at small sizes. Italics are
+used only for the second line of a hero title, in Newsreader. The
 audit rule `small-display-font` flags `font-serif` without a `text-2xl` or larger size. The
 Shimmy wordmark, the seal and the intro animations are exempt.
 
@@ -170,7 +171,7 @@ Hero clips live in `public/videos/hero/` and are cut without captions, app water
 
 `npm run audit:design` scans every page and component for default-palette colours, raw
 hex values, off-scale letter-spacing, rounded corners on square components, hand-styled
-buttons, text inputs without `field`, Italiana below `text-2xl` and text characters used
+buttons, text inputs without `field`, Newsreader below `text-2xl` and text characters used
 as icons. `npm test` runs the same scan, so a pull
 request that breaks a rule fails its tests. The exceptions above are listed in
 `scripts/audit-design-system.mjs`.

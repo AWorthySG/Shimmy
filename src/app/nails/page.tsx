@@ -37,7 +37,7 @@ export default function NailsPage() {
           <>
             {t("nails.hero.title.1")}
             <br />
-            <em className="font-sans italic font-normal text-on-scrim/90">{t("nails.hero.title.2")}</em>
+            <em className="italic font-normal text-on-scrim/90">{t("nails.hero.title.2")}</em>
           </>
         }
         desc={t("nails.hero.desc")}

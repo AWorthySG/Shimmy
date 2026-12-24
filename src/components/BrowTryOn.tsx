@@ -1227,7 +1227,7 @@ export default function BrowTryOn() {
             )}
           </div>
 
-          <p className="mt-6 text-center text-xs text-warm-gray italic">
+          <p className="mt-6 text-center text-xs text-warm-gray">
             {t("tryon.tip")}
           </p>
 
@@ -1301,7 +1301,7 @@ export default function BrowTryOn() {
           <div className="grid gap-6 sm:gap-8 lg:grid-cols-[1.4fr_1fr]">
             {/* Canvas column */}
             <div>
-              <p className="text-xs text-vermillion-dark italic mb-3">
+              <p className="text-xs text-vermillion-dark mb-3">
                 {t("tryon.tip")}
               </p>
               <div

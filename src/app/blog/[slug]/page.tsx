@@ -45,7 +45,7 @@ export default function BlogArticlePage() {
             <span className={`tag ${post.category === 'brows' ? '' : 'tag-jade'}`}>
               {t(post.categoryKey)}
             </span>
-            <span className="text-[10px] text-warm-gray">
+            <span className="text-[11px] text-warm-gray">
               {post.readTime} {t('blog.readtime')}
             </span>
           </div>
@@ -71,11 +71,9 @@ export default function BlogArticlePage() {
         />
       </div>
 
-      {/* Divider */}
-      <div className="mx-auto my-6 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* Article Content */}
-      <section className="bg-soft-white py-10 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl space-y-5 sm:space-y-6">
           {post.contentKeys.map((key, i) => (
             <AnimateOnScroll key={key} animation="fade-up" delay={i * 60}>
@@ -117,7 +115,7 @@ export default function BlogArticlePage() {
       ) : null}
 
       {/* CTA */}
-      <section className="bg-cream py-10 sm:py-14 px-4 sm:px-6 text-center">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6 text-center">
         <p className="text-sm text-charcoal-light">
           {t('blog.cta')}
         </p>
@@ -141,10 +139,9 @@ export default function BlogArticlePage() {
 
       {/* Related Articles */}
       {related.length > 0 && (
-        <section className="bg-soft-white py-10 sm:py-14 px-4 sm:px-6">
+        <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
           <div className="mx-auto max-w-3xl">
             <div className="text-center mb-8">
-              <div className="mx-auto h-[2px] w-[40px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
               <h3 className="font-serif text-xl sm:text-2xl text-charcoal">
                 {t('blog.related')}
               </h3>
@@ -156,7 +153,7 @@ export default function BlogArticlePage() {
                   href={`/blog/${rel.slug}`}
                   className="group border border-vermillion/15 bg-cream/50 p-5 hover:border-vermillion/40 transition-all duration-300"
                 >
-                  <span className={`text-[9px] uppercase tracking-label px-2 py-0.5 border ${
+                  <span className={`text-[11px] uppercase tracking-label px-2 py-0.5 border ${
  rel.category === 'brows'
  ? 'text-vermillion-dark border-vermillion/20'
  : 'text-jade border-jade/20'

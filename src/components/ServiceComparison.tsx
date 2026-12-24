@@ -57,10 +57,9 @@ export default function ServiceComparison() {
   const { t } = useI18n()
 
   return (
-    <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+    <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
       <div className="mx-auto max-w-4xl">
         <div className="text-center mb-8 sm:mb-12">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
             {t('compare.heading')}
           </h2>
@@ -70,19 +69,19 @@ export default function ServiceComparison() {
           <table className="w-full min-w-[600px] border-collapse">
             <thead>
               <tr className="border-b-2 border-vermillion/20">
-                <th className="py-3 px-3 text-left text-[10px] uppercase tracking-label text-vermillion-dark font-medium">
+                <th className="py-3 px-3 text-left text-[11px] uppercase tracking-label text-vermillion-dark font-medium">
                   {t('compare.title')}
                 </th>
-                <th className="py-3 px-3 text-left text-[10px] uppercase tracking-label text-vermillion-dark font-medium">
+                <th className="py-3 px-3 text-left text-[11px] uppercase tracking-label text-vermillion-dark font-medium">
                   {t('compare.duration')}
                 </th>
-                <th className="py-3 px-3 text-left text-[10px] uppercase tracking-label text-vermillion-dark font-medium">
+                <th className="py-3 px-3 text-left text-[11px] uppercase tracking-label text-vermillion-dark font-medium">
                   {t('compare.longevity')}
                 </th>
-                <th className="py-3 px-3 text-left text-[10px] uppercase tracking-label text-vermillion-dark font-medium">
+                <th className="py-3 px-3 text-left text-[11px] uppercase tracking-label text-vermillion-dark font-medium">
                   {t('compare.skintype')}
                 </th>
-                <th className="py-3 px-3 text-right text-[10px] uppercase tracking-label text-vermillion-dark font-medium">
+                <th className="py-3 px-3 text-right text-[11px] uppercase tracking-label text-vermillion-dark font-medium">
                   {t('compare.price')}
                 </th>
               </tr>
@@ -102,7 +101,7 @@ export default function ServiceComparison() {
                       {t(svc.titleKey)}
                     </span>
                     {svc.popular && (
-                      <span className="ml-2 inline-block bg-vermillion text-soft-white text-[9px] uppercase tracking-button px-1.5 py-0.5">
+                      <span className="ml-2 inline-block bg-vermillion text-soft-white text-[11px] uppercase tracking-button px-1.5 py-0.5">
                         {t('badge.popular')}
                       </span>
                     )}

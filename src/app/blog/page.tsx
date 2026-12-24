@@ -27,9 +27,8 @@ export default function BlogPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t('blog.tag')}
           </p>
@@ -42,11 +41,9 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* Divider */}
-      <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* Article Grid */}
-      <section className="bg-soft-white py-10 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-5xl">
           {/* Search Input */}
           <div className="relative mb-6">
@@ -114,7 +111,7 @@ export default function BlogPage() {
                       <span className={`tag ${post.category === 'brows' ? '' : 'tag-jade'}`}>
                         {t(post.categoryKey)}
                       </span>
-                      <span className="text-[10px] text-warm-gray">
+                      <span className="text-[11px] text-warm-gray">
                         {post.readTime} {t('blog.readtime')}
                       </span>
                     </div>
@@ -133,7 +130,7 @@ export default function BlogPage() {
                         {post.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="text-[9px] uppercase tracking-button px-1.5 py-0.5 bg-charcoal/5 text-warm-gray"
+                            className="text-[11px] uppercase tracking-button px-1.5 py-0.5 bg-charcoal/5 text-warm-gray"
                           >
                             {tag}
                           </span>
@@ -143,7 +140,6 @@ export default function BlogPage() {
                       <p className="mt-4 text-xs uppercase tracking-button text-vermillion-dark group-hover:text-vermillion transition-colors">
                         {t('blog.readmore')}<TrailingArrow />
                       </p>
-                      <div className="mt-3 h-[1px] w-6 bg-vermillion/30 transition-all duration-500 group-hover:w-10 group-hover:bg-vermillion" />
                     </div>
                   </Link>
                 ))}

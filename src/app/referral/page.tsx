@@ -92,9 +92,8 @@ export default function ReferralPage() {
       )}
 
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t('referral.tag')}
           </p>
@@ -108,7 +107,7 @@ export default function ReferralPage() {
       </section>
 
       {/* How it works */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center font-serif text-2xl sm:text-3xl text-charcoal mb-10">
             {t('referral.how.title')}
@@ -132,7 +131,7 @@ export default function ReferralPage() {
       </section>
 
       {/* Generate code form */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-md">
           {!generatedCode ? (
             <div className="border border-vermillion/15 bg-soft-white p-6 sm:p-8">
@@ -170,7 +169,7 @@ export default function ReferralPage() {
 
               {/* Code display */}
               <div className="bg-cream border border-vermillion/20 px-6 py-4 mb-4">
-                <p className="text-[10px] uppercase tracking-label text-vermillion-dark mb-1">
+                <p className="text-[11px] uppercase tracking-label text-vermillion-dark mb-1">
                   {t('referral.success.code')}
                 </p>
                 <p className="font-serif text-2xl sm:text-3xl text-charcoal tracking-wider">

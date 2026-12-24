@@ -204,7 +204,7 @@ export default function BookingForm() {
               }}
             />
           </div>
-          <p className="text-[10px] text-warm-gray text-center mt-3">
+          <p className="text-[11px] text-warm-gray text-center mt-3">
             {t("book.step.date.note")}
           </p>
         </div>
@@ -282,7 +282,7 @@ export default function BookingForm() {
 
           <div className="space-y-4">
             <div>
-              <label htmlFor="booking-name" className="block text-[10px] uppercase tracking-button text-vermillion-dark mb-1.5">
+              <label htmlFor="booking-name" className="block text-[11px] uppercase tracking-button text-vermillion-dark mb-1.5">
                 Name <span className="text-error">*</span>
               </label>
               <input
@@ -296,7 +296,7 @@ export default function BookingForm() {
               />
             </div>
             <div>
-              <label htmlFor="booking-phone" className="block text-[10px] uppercase tracking-button text-vermillion-dark mb-1.5">
+              <label htmlFor="booking-phone" className="block text-[11px] uppercase tracking-button text-vermillion-dark mb-1.5">
                 Phone <span className="text-error">*</span>
               </label>
               <input
@@ -310,8 +310,8 @@ export default function BookingForm() {
               />
             </div>
             <div>
-              <label htmlFor="booking-email" className="block text-[10px] uppercase tracking-button text-vermillion-dark mb-1.5">
-                Email <span className="text-warm-gray text-[9px]">(optional)</span>
+              <label htmlFor="booking-email" className="block text-[11px] uppercase tracking-button text-vermillion-dark mb-1.5">
+                Email <span className="text-warm-gray text-[11px]">(optional)</span>
               </label>
               <input
                 id="booking-email"
@@ -324,8 +324,8 @@ export default function BookingForm() {
               />
             </div>
             <div>
-              <label htmlFor="booking-notes" className="block text-[10px] uppercase tracking-button text-vermillion-dark mb-1.5">
-                Notes <span className="text-warm-gray text-[9px]">(optional)</span>
+              <label htmlFor="booking-notes" className="block text-[11px] uppercase tracking-button text-vermillion-dark mb-1.5">
+                Notes <span className="text-warm-gray text-[11px]">(optional)</span>
               </label>
               <textarea
                 id="booking-notes"
@@ -374,38 +374,38 @@ export default function BookingForm() {
 
           <div className="border border-vermillion/15 bg-cream/30 p-5 sm:p-6 space-y-4">
             <div className="flex justify-between items-start">
-              <span className="text-[10px] uppercase tracking-button text-warm-gray">{t("book.label.service")}</span>
+              <span className="text-[11px] uppercase tracking-button text-warm-gray">{t("book.label.service")}</span>
               <span className="text-sm text-charcoal text-right">{selectedService?.name}</span>
             </div>
             <div className="h-[1px] bg-vermillion/10" />
             <div className="flex justify-between items-start">
-              <span className="text-[10px] uppercase tracking-button text-warm-gray">{t("book.label.date")}</span>
+              <span className="text-[11px] uppercase tracking-button text-warm-gray">{t("book.label.date")}</span>
               <span className="text-sm text-charcoal text-right">
                 {selectedDate && formatDisplayDate(selectedDate)}
               </span>
             </div>
             <div className="h-[1px] bg-vermillion/10" />
             <div className="flex justify-between items-start">
-              <span className="text-[10px] uppercase tracking-button text-warm-gray">{t("book.label.time")}</span>
+              <span className="text-[11px] uppercase tracking-button text-warm-gray">{t("book.label.time")}</span>
               <span className="text-sm text-charcoal text-right">
                 {selectedTime && formatTime(selectedTime)} ({selectedService?.duration} min)
               </span>
             </div>
             <div className="h-[1px] bg-vermillion/10" />
             <div className="flex justify-between items-start">
-              <span className="text-[10px] uppercase tracking-button text-warm-gray">{t('book.label.name')}</span>
+              <span className="text-[11px] uppercase tracking-button text-warm-gray">{t('book.label.name')}</span>
               <span className="text-sm text-charcoal text-right">{clientName}</span>
             </div>
             <div className="h-[1px] bg-vermillion/10" />
             <div className="flex justify-between items-start">
-              <span className="text-[10px] uppercase tracking-button text-warm-gray">{t('book.label.phone')}</span>
+              <span className="text-[11px] uppercase tracking-button text-warm-gray">{t('book.label.phone')}</span>
               <span className="text-sm text-charcoal text-right">{clientPhone}</span>
             </div>
             {clientEmail && (
               <>
                 <div className="h-[1px] bg-vermillion/10" />
                 <div className="flex justify-between items-start">
-                  <span className="text-[10px] uppercase tracking-button text-warm-gray">{t('book.label.email')}</span>
+                  <span className="text-[11px] uppercase tracking-button text-warm-gray">{t('book.label.email')}</span>
                   <span className="text-sm text-charcoal text-right">{clientEmail}</span>
                 </div>
               </>
@@ -414,7 +414,7 @@ export default function BookingForm() {
               <>
                 <div className="h-[1px] bg-vermillion/10" />
                 <div className="flex justify-between items-start">
-                  <span className="text-[10px] uppercase tracking-button text-warm-gray">{t('book.label.notes')}</span>
+                  <span className="text-[11px] uppercase tracking-button text-warm-gray">{t('book.label.notes')}</span>
                   <span className="text-sm text-charcoal text-right max-w-[200px]">{notes}</span>
                 </div>
               </>
@@ -445,7 +445,7 @@ export default function BookingForm() {
             {bookingResult.message}
           </p>
           <div className="mt-6 border border-vermillion/15 bg-cream/30 p-4 inline-block">
-            <p className="text-[10px] uppercase tracking-button text-warm-gray mb-1">
+            <p className="text-[11px] uppercase tracking-button text-warm-gray mb-1">
               {t("book.done.ref")}
             </p>
             <p className="text-sm font-medium text-charcoal">{bookingResult.id.slice(0, 8).toUpperCase()}</p>

@@ -92,9 +92,8 @@ export default function ContactPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("contact.tag")}
           </p>
@@ -108,15 +107,13 @@ export default function ContactPage() {
       </section>
 
       {/* Contact content */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto grid max-w-5xl gap-10 sm:gap-12 md:grid-cols-2">
           {/* Booking CTAs */}
           <AnimateOnScroll animation="fade-right">
           <div>
-            <div className="h-[2px] w-[60px] bg-gradient-to-r from-vermillion/60 to-transparent mb-4" />
             <h2 className="font-serif text-xl sm:text-2xl text-charcoal md:text-3xl">
-              {t("contact.book.title.1")}
-              <br />
+              {t("contact.book.title.1")}{" "}
               {t("contact.book.title.2")}
             </h2>
             <p className="mt-3 sm:mt-4 text-sm leading-relaxed text-charcoal-light">
@@ -192,7 +189,7 @@ export default function ContactPage() {
 
             {/* TODO: Update your operating hours */}
             <div className="mt-8 sm:mt-10 border-t border-vermillion/10 pt-6 sm:pt-8">
-              <h3 className="text-[10px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-4">
+              <h3 className="text-[11px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-4">
                 {t("contact.hours.tag")}
               </h3>
               <ul className="space-y-2 text-sm text-charcoal-light">
@@ -216,7 +213,6 @@ export default function ContactPage() {
           {/* Map / Location */}
           <AnimateOnScroll animation="fade-left" delay={150}>
           <div>
-            <div className="h-[2px] w-[60px] bg-gradient-to-r from-vermillion/60 to-transparent mb-4" />
             <h2 className="font-serif text-xl sm:text-2xl text-charcoal md:text-3xl">
               {t("contact.visit.title")}
             </h2>
@@ -226,15 +222,15 @@ export default function ContactPage() {
 
             {/* Mini booking calendar */}
             <div className="mt-6 sm:mt-8">
-              <h3 className="text-[10px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-4">
+              <h3 className="text-[11px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-4">
                 Check availability
               </h3>
               <MiniBookingCalendar />
             </div>
 
             {/* Pre-visit info */}
-            <div className="mt-6 sm:mt-8 oriental-corner border border-vermillion/15 bg-cream/30 p-5 sm:p-6 border-glow">
-              <h3 className="text-[10px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-3">
+            <div className="mt-6 sm:mt-8 border border-vermillion/15 bg-cream/30 p-5 sm:p-6 border-glow">
+              <h3 className="text-[11px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-3">
                 {t("contact.prep.tag")}
               </h3>
               {/* TODO: Update pre-visit instructions */}

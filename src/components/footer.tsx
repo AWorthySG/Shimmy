@@ -13,7 +13,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-charcoal/10 bg-cream-dark text-charcoal-light safe-bottom">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
+      <div className="mx-auto max-w-[75rem] px-4 sm:px-6 py-12 sm:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Brand and booking */}
           <div className="lg:col-span-4">
@@ -23,7 +23,7 @@ export function Footer() {
                 美
               </span>
             </div>
-            <p className="mt-1 text-[10px] uppercase tracking-eyebrow text-vermillion-dark">Beauty Studio</p>
+            <p className="mt-1 text-[11px] uppercase tracking-eyebrow text-vermillion-dark">Beauty Studio</p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-warm-gray">{t("footer.desc")}</p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link href="/brows#book" className="btn btn-primary btn-sm">

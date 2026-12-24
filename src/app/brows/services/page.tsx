@@ -7,7 +7,6 @@ import { useI18n } from "@/lib/i18n";
 import FAQ, { faqKeys } from "@/components/FAQ";
 import StickyBookBar from "@/components/StickyBookBar";
 import ServiceComparison from "@/components/ServiceComparison";
-import ServiceFAQ from "@/components/ServiceFAQ";
 import Glossary from "@/components/Glossary";
 import { BROW_SERVICES } from "@/lib/brow-services";
 import { Check, TrailingArrow } from "@/components/icons";
@@ -115,9 +114,8 @@ export default function ServicesPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("svcpage.tag")}
           </p>
@@ -130,53 +128,39 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Oriental divider */}
-      <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* Services list */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
-        <div className="mx-auto max-w-4xl space-y-6 sm:space-y-8">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
+        <div className="mx-auto max-w-6xl space-y-5 sm:space-y-6">
           {services.map((service, i) => (
             <AnimateOnScroll key={service.title} animation="fade-up" delay={i * 80}>
             <div
-              className="relative group oriental-corner card-lift border border-vermillion/15 bg-cream/30 overflow-hidden hover:border-vermillion/40"
+              className="relative group grid md:grid-cols-[320px_1fr] border border-vermillion/15 bg-cream/30 overflow-hidden hover:border-vermillion/40"
             >
-              {/* Most Popular badge (Task 5) */}
-              {service.popular && (
-                <span className="absolute top-0 right-0 z-20 bg-gold text-soft-white text-[10px] uppercase tracking-button font-bold px-3 py-1.5">
-                  {t("badge.popular")}
-                </span>
-              )}
-              {/* Service photo — real if available, gradient placeholder otherwise */}
-              <div className="relative w-full aspect-[2/1] overflow-hidden bg-cream-dark">
-                {service.image ? (
+              {service.image && (
+                <div className="relative aspect-[3/2] overflow-hidden bg-cream-dark md:aspect-auto">
                   <Image
                     src={service.image}
                     alt={`${service.title} at Shimmy brow studio`}
                     fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 320px"
                   />
-                ) : (
-                  <div className="absolute inset-0 bg-gradient-to-br from-cream-dark/60 via-cream to-soft-white flex items-center justify-center">
-                    <div className="text-center px-6">
-                      <div className="mx-auto w-16 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-3" />
-                      <p className="text-[10px] uppercase tracking-eyebrow text-warm-gray/50">
-                        {service.title}
-                      </p>
-                      <div className="mx-auto w-16 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-3" />
-                    </div>
-                  </div>
-                )}
-              </div>
+                </div>
+              )}
 
-              <div className="p-5 sm:p-8 md:p-10">
+              <div className={`p-5 sm:p-8 ${service.image ? "" : "md:col-span-2"}`}>
               <div className="flex flex-col gap-3 sm:gap-4 md:flex-row md:items-start md:justify-between">
                 <div className="flex-1">
                   <div className="flex items-center gap-3">
                     <h2 className="font-serif text-xl sm:text-2xl text-charcoal">
                       {service.title}
                     </h2>
+                    {service.popular && (
+                      <span className="border border-gold px-2 py-0.5 text-[11px] uppercase tracking-button text-vermillion-dark">
+                        {t("badge.popular")}
+                      </span>
+                    )}
                   </div>
                   <p className="mt-3 sm:mt-4 text-sm leading-relaxed text-charcoal-light">
                     {service.description}
@@ -186,7 +170,7 @@ export default function ServicesPage() {
                   <p className="font-sans font-medium text-lg sm:text-xl text-vermillion">
                     {service.price}
                   </p>
-                  <p className="text-[10px] sm:text-xs uppercase tracking-button text-warm-gray">
+                  <p className="text-[11px] sm:text-xs uppercase tracking-button text-warm-gray">
                     {service.duration}
                   </p>
                 </div>
@@ -194,7 +178,7 @@ export default function ServicesPage() {
 
               {/* Includes */}
               <div className="mt-4 sm:mt-6 border-t border-vermillion/10 pt-4 sm:pt-6">
-                <p className="text-[10px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-3">
+                <p className="text-[11px] sm:text-xs uppercase tracking-label text-vermillion-dark mb-3">
                   {t("svcpage.includes")}
                 </p>
                 <ul className="grid gap-2 sm:grid-cols-2">
@@ -217,8 +201,6 @@ export default function ServicesPage() {
                 </ul>
               </div>
 
-              {/* Service-specific FAQ */}
-              <ServiceFAQ serviceId={service.id} />
 
               {serviceSlug(service.id) && (
                 <Link
@@ -239,7 +221,7 @@ export default function ServicesPage() {
       <ServiceComparison />
 
       {/* CTA */}
-      <section className="bg-cream py-12 sm:py-16 px-4 sm:px-6 text-center">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-2xl">
           <h2 className="font-serif text-xl sm:text-2xl text-charcoal md:text-3xl">
             {t("svcpage.unsure.title")}
@@ -271,10 +253,9 @@ export default function ServicesPage() {
       </section>
 
       {/* ─── FAQ Section (Task 12) ─── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-3xl">
           <div className="text-center mb-8 sm:mb-12">
-            <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
             <p className="eyebrow">
               {t("faq.tag")}
             </p>
@@ -302,7 +283,7 @@ export default function ServicesPage() {
       </section>
 
       {/* ─── Bundle Offer (Task 8) ─── */}
-      <section className="relative overflow-hidden bg-charcoal text-soft-white py-12 sm:py-16 px-4 sm:px-6 text-center">
+      <section className="relative overflow-hidden bg-charcoal text-soft-white py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--vermillion)_0%,_transparent_70%)] opacity-10" />
         <div className="relative z-10 mx-auto max-w-2xl">
           <h2 className="font-serif text-2xl sm:text-3xl text-gold md:text-4xl">{t("bundle.title")}</h2>

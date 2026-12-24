@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { AnimateOnScroll } from "@/components/animate-on-scroll";
 import { useI18n } from "@/lib/i18n";
-import { ImageIcon, Sparkle } from "@/components/icons";
 
 /* ──────────────────────────────────────────────
    TODO: Update these values to reflect your
@@ -35,9 +34,8 @@ export default function AboutPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("aboutpage.tag")}
           </p>
@@ -48,28 +46,14 @@ export default function AboutPage() {
       </section>
 
       {/* Story */}
-      <section className="bg-soft-white py-16 sm:py-20 md:py-24 px-4 sm:px-6">
-        <div className="mx-auto grid max-w-6xl items-center gap-8 sm:gap-12 md:gap-16 md:grid-cols-2">
-          {/* ┌──────────────────────────────────────┐
-              │  TODO: Replace with your photo.       │
-              │  Use next/image:                       │
-              │  <Image src="/artist.jpg" fill         │
-              │    alt="Shimmyhands artist"            │
-              │    className="object-cover" />         │
-              └──────────────────────────────────────┘ */}
-          <AnimateOnScroll animation="fade-right">
-          <div className="aspect-[3/4] bg-gradient-to-br from-vermillion/10 via-cream-dark to-jade/5 flex items-center justify-center reveal-overlay">
-            <ImageIcon className="h-12 w-12 text-gold/40" />
-          </div>
-          </AnimateOnScroll>
-
-          <AnimateOnScroll animation="fade-left" delay={150}>
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
+        <div className="mx-auto max-w-3xl">
+          <AnimateOnScroll animation="fade-up">
           <div>
-            <div className="h-[2px] w-[60px] bg-gradient-to-r from-vermillion/60 to-transparent mb-4" />
             {/* TODO: Update about headline */}
             <h2 className="font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
               {t("aboutpage.headline.1")}
-              <br />
+{" "}
               {t("aboutpage.headline.2")}
             </h2>
 
@@ -93,14 +77,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Oriental divider */}
-      <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* Values */}
-      <section className="bg-cream py-16 sm:py-20 md:py-24 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
-            <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
             <p className="eyebrow">
               {t("aboutpage.values.tag")}
             </p>
@@ -131,40 +112,20 @@ export default function AboutPage() {
       {/* Certifications */}
       <section className="bg-cream-dark py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-4xl text-center">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
-          <p className="text-[10px] sm:text-xs uppercase tracking-eyebrow text-vermillion">
+          <p className="text-[11px] sm:text-xs uppercase tracking-eyebrow text-vermillion">
             {t("aboutpage.certs.tag")}
           </p>
           <h2 className="mt-4 font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
             {t("aboutpage.certs.title")}
           </h2>
-          {/* TODO: Update with your actual certifications */}
           <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-warm-gray">
             {t("aboutpage.certs.desc")}
           </p>
-          {/* ┌──────────────────────────────────────┐
-              │  TODO: Replace with your actual       │
-              │  certification logos / badges.         │
-              │  Use next/image for each.              │
-              └──────────────────────────────────────┘ */}
-          {/* TODO: Replace placeholder certification badges with real logos */}
-          <div className="mt-8 sm:mt-12 grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 max-w-md sm:max-w-none mx-auto">
-            {[1, 2, 3].map(
-              (n) => (
-                <div
-                  key={n}
-                  className="flex h-16 sm:h-20 items-center justify-center border border-vermillion/15 text-[10px] sm:text-xs text-warm-gray/40"
-                >
-                  <Sparkle className="h-4 w-4" />
-                </div>
-              ),
-            )}
-          </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="bg-cream py-12 sm:py-16 px-4 sm:px-6 text-center">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6 text-center">
         <h2 className="font-serif text-xl sm:text-2xl text-charcoal md:text-3xl">
           {t("aboutpage.cta.title.1")} <span className="text-vermillion">{t("aboutpage.cta.title.2")}</span>?
         </h2>

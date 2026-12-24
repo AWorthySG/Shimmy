@@ -13,10 +13,9 @@ export default function BrowTryOnPage() {
   return (
     <>
       {/* ─── Header ─── */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
           <AnimateOnScroll animation="fade-up">
-            <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
             <p className="eyebrow">
               {t("tryon.tag")}
             </p>
@@ -34,11 +33,9 @@ export default function BrowTryOnPage() {
         </div>
       </section>
 
-      {/* Oriental divider */}
-      <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* ─── Visualizer ─── */}
-      <section className="bg-soft-white py-10 sm:py-14 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <BrowTryOn />
       </section>
 
@@ -46,7 +43,7 @@ export default function BrowTryOnPage() {
       <TryOnGallery />
 
       {/* ─── How to Use ─── */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <AnimateOnScroll animation="fade-up" className="text-center">
             <p className="eyebrow">

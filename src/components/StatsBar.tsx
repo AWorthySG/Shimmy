@@ -24,7 +24,7 @@ export default function StatsBar({ tone = 'dark' }: { tone?: 'dark' | 'light' })
     <dl className={`grid grid-cols-3 gap-4 py-8 sm:py-10 border-y mx-auto max-w-4xl ${light ? 'border-on-scrim/25' : 'border-vermillion/15'}`}>
       {stats.map((s) => (
         <div key={s.labelKey} className="flex flex-col-reverse justify-end text-center">
-          <dt className={`mt-1 text-[10px] sm:text-xs uppercase tracking-button ${light ? 'text-on-scrim/75' : 'text-warm-gray'}`}>{t(s.labelKey)}</dt>
+          <dt className={`mt-1 text-[11px] sm:text-xs uppercase tracking-button ${light ? 'text-on-scrim/75' : 'text-warm-gray'}`}>{t(s.labelKey)}</dt>
           <dd className={`font-serif text-3xl sm:text-4xl ${light ? 'text-on-scrim' : 'text-charcoal'}`}>
             {s.target.toFixed(s.decimals)}
             {s.suffix}

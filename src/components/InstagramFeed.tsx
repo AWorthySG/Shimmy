@@ -46,10 +46,9 @@ export default function InstagramFeed() {
   const { t } = useI18n()
 
   return (
-    <section className="bg-soft-white py-12 sm:py-16 px-4 sm:px-6">
+    <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-8">
-          <div className="mx-auto h-[2px] w-[50px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
           <p className="eyebrow">
             {t('instagram.tag')}
           </p>
@@ -79,7 +78,7 @@ export default function InstagramFeed() {
               {/* Center content */}
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 opacity-70 group-hover:opacity-100 transition-opacity duration-300">
                 <InstagramIcon />
-                <span className="text-[9px] sm:text-[10px] uppercase tracking-label text-charcoal/60 px-2 text-center">
+                <span className="text-[11px] uppercase tracking-label text-charcoal/60 px-2 text-center">
                   {t(post.labelKey)}
                 </span>
               </div>

@@ -89,7 +89,7 @@ export default function ProductDetailPage() {
       </div>
 
       {/* ─── Product Detail ─── */}
-      <section className="bg-soft-white py-10 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl grid gap-8 sm:gap-12 md:grid-cols-2">
           {/* Image gallery */}
           <AnimateOnScroll animation="fade-right">
@@ -128,7 +128,7 @@ export default function ProductDetailPage() {
                       <ArrowRight className="h-4 w-4" />
                     </button>
                     {/* Image counter */}
-                    <div className="absolute bottom-2 right-2 bg-charcoal/60 text-soft-white text-[10px] px-2 py-1">
+                    <div className="absolute bottom-2 right-2 bg-charcoal/60 text-soft-white text-[11px] px-2 py-1">
                       {activeImage + 1} / {product.images.length}
                     </div>
                   </>
@@ -164,7 +164,7 @@ export default function ProductDetailPage() {
           {/* Product info */}
           <AnimateOnScroll animation="fade-left" delay={150}>
             <div>
-              <p className="text-[10px] uppercase tracking-label text-warm-gray">
+              <p className="text-[11px] uppercase tracking-label text-warm-gray">
                 {product.collection}
               </p>
               <h1 className="mt-2 font-serif text-3xl sm:text-4xl text-charcoal tracking-wide">
@@ -252,7 +252,7 @@ export default function ProductDetailPage() {
                   {product.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-[9px] uppercase tracking-button text-warm-gray border border-gold/15 px-2.5 py-1"
+                      className="text-[11px] uppercase tracking-button text-warm-gray border border-gold/15 px-2.5 py-1"
                     >
                       {tag}
                     </span>
@@ -267,9 +267,8 @@ export default function ProductDetailPage() {
       {/* ─── You May Also Like ─── */}
       {related.length > 0 && (
         <>
-          <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
-          <section className="bg-cream py-12 sm:py-16 px-4 sm:px-6">
+          <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
             <div className="mx-auto max-w-6xl">
               <AnimateOnScroll animation="fade-up" className="text-center mb-10">
                 <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
@@ -298,7 +297,7 @@ export default function ProductDetailPage() {
                           <div className="w-full h-full flex items-center justify-center">
                             <div className="text-center px-4">
                               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-2" />
-                              <p className="text-[9px] uppercase tracking-eyebrow text-warm-gray/40">
+                              <p className="text-[11px] uppercase tracking-eyebrow text-warm-gray/40">
                                 {relProduct.title}
                               </p>
                               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-2" />

@@ -74,7 +74,7 @@ export function Navbar() {
   return (
     <>
     <header ref={headerRef} className="sticky top-0 z-50 bg-soft-white/90 backdrop-blur-safe border-b border-gold/15 safe-top">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
+      <nav className="mx-auto flex max-w-[75rem] items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
         {/* Brand */}
         <Link href="/" className="group flex items-center gap-3">
           {/* Small vermillion seal mark */}
@@ -85,7 +85,7 @@ export function Navbar() {
             <span className="font-serif text-xl sm:text-2xl tracking-wide text-charcoal">
               Shimmy
             </span>
-            <span className="text-[9px] sm:text-[10px] uppercase tracking-eyebrow text-warm-gray">
+            <span className="text-[11px] uppercase tracking-eyebrow text-warm-gray">
               Beauty Studio
             </span>
           </div>
@@ -223,7 +223,7 @@ export function Navbar() {
               <path d="M16 10a4 4 0 01-8 0" />
             </svg>
             {cartCount > 0 && (
-              <span className="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-vermillion text-[9px] font-medium text-soft-white">
+              <span className="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-vermillion text-[11px] font-medium text-soft-white">
                 {cartCount}
               </span>
             )}
@@ -265,7 +265,7 @@ export function Navbar() {
               <path d="M16 10a4 4 0 01-8 0" />
             </svg>
             {cartCount > 0 && (
-              <span className="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-vermillion text-[9px] font-medium text-soft-white">
+              <span className="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-vermillion text-[11px] font-medium text-soft-white">
                 {cartCount}
               </span>
             )}
@@ -320,7 +320,7 @@ export function Navbar() {
               </svg>
               {t("nav.wishlist")}
               {wishlistCount > 0 && (
-                <span className="flex h-4 min-w-4 px-1 items-center justify-center rounded-full bg-vermillion text-[9px] font-medium text-soft-white">
+                <span className="flex h-4 min-w-4 px-1 items-center justify-center rounded-full bg-vermillion text-[11px] font-medium text-soft-white">
                   {wishlistCount}
                 </span>
               )}
@@ -340,7 +340,7 @@ export function Navbar() {
           <div className="px-6 pb-8">
             {/* Brows group */}
             <div className="mb-5">
-              <p className="text-[10px] uppercase tracking-label text-warm-gray mb-2">{t("nav.brows")}</p>
+              <p className="text-[11px] uppercase tracking-label text-warm-gray mb-2">{t("nav.brows")}</p>
               <ul className="space-y-1">
                 {browsLinks.map(({ href, key }) => (
                   <li key={href}>
@@ -360,7 +360,7 @@ export function Navbar() {
 
             {/* Nails group */}
             <div className="mb-5">
-              <p className="text-[10px] uppercase tracking-label text-warm-gray mb-2">{t("nav.nails")}</p>
+              <p className="text-[11px] uppercase tracking-label text-warm-gray mb-2">{t("nav.nails")}</p>
               <ul className="space-y-1">
                 {nailsLinks.map(({ href, key }) => (
                   <li key={href}>
@@ -380,7 +380,7 @@ export function Navbar() {
 
             {/* Info group */}
             <div className="mb-6">
-              <p className="text-[10px] uppercase tracking-label text-warm-gray mb-2">{t("nav.mobile.info")}</p>
+              <p className="text-[11px] uppercase tracking-label text-warm-gray mb-2">{t("nav.mobile.info")}</p>
               <ul className="space-y-1">
                 {[
                   { href: "/about", key: "nav.about" },

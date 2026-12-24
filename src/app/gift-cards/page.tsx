@@ -106,9 +106,8 @@ export default function GiftCardsPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t('gift.tag')}
           </p>
@@ -122,7 +121,7 @@ export default function GiftCardsPage() {
       </section>
 
       {/* Gift card visual */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-lg">
           {/* CSS-only gift card */}
           <div className="relative bg-gradient-to-br from-charcoal to-charcoal-light p-6 sm:p-8 aspect-[1.6/1] flex flex-col justify-between overflow-hidden">
@@ -133,13 +132,13 @@ export default function GiftCardsPage() {
             <div className="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-vermillion/40" />
 
             <div>
-              <p className="text-[9px] sm:text-[10px] uppercase tracking-eyebrow text-vermillion/80">
+              <p className="text-[11px] uppercase tracking-eyebrow text-vermillion/80">
                 {t('gift.card.label')}
               </p>
               <h3 className="font-serif text-xl sm:text-2xl text-soft-white mt-1 tracking-wide">Shimmy</h3>
             </div>
             <div className="text-right">
-              <p className="text-[10px] uppercase tracking-label text-soft-white/50">{t('gift.card.value')}</p>
+              <p className="text-[11px] uppercase tracking-label text-soft-white/50">{t('gift.card.value')}</p>
               <p className="font-serif text-3xl sm:text-4xl text-gold">S${effectiveValue || '—'}</p>
             </div>
           </div>
@@ -147,7 +146,7 @@ export default function GiftCardsPage() {
       </section>
 
       {/* Purchase form */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-md">
           {!purchasedCode ? (
             <div className="border border-vermillion/15 bg-soft-white p-6 sm:p-8">
@@ -281,7 +280,7 @@ export default function GiftCardsPage() {
               <p className="text-sm text-warm-gray mb-6">{t('gift.purchase.success.desc')}</p>
 
               <div className="bg-cream border border-vermillion/20 px-6 py-4 mb-4">
-                <p className="text-[10px] uppercase tracking-label text-vermillion-dark mb-1">
+                <p className="text-[11px] uppercase tracking-label text-vermillion-dark mb-1">
                   {t('gift.purchase.success.code')}
                 </p>
                 <p className="font-serif text-2xl sm:text-3xl text-charcoal tracking-wider">
@@ -306,7 +305,7 @@ export default function GiftCardsPage() {
       </section>
 
       {/* Check balance */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-md">
           <div className="border border-vermillion/15 bg-cream/30 p-6 sm:p-8">
             <h2 className="font-sans font-medium text-xl text-charcoal text-center mb-6">
@@ -336,7 +335,7 @@ export default function GiftCardsPage() {
 
             {checkResult && (
               <div className="mt-6 border-t border-vermillion/10 pt-6 text-center">
-                <p className="text-[10px] uppercase tracking-label text-vermillion-dark mb-1">
+                <p className="text-[11px] uppercase tracking-label text-vermillion-dark mb-1">
                   {t('gift.check.balance')}
                 </p>
                 <p className="font-serif text-3xl text-charcoal">
@@ -347,7 +346,7 @@ export default function GiftCardsPage() {
                   <span className="text-charcoal">{checkResult.recipient_name}</span>
                 </p>
                 <span
-                  className={`inline-block mt-2 text-[10px] uppercase tracking-button px-2 py-0.5 border ${
+                  className={`inline-block mt-2 text-[11px] uppercase tracking-button px-2 py-0.5 border ${
  checkResult.is_active
  ? 'text-jade border-jade/20 bg-jade/5'
  : 'text-error border-error/30 bg-error/5'

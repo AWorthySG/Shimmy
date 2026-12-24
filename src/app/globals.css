@@ -1112,3 +1112,31 @@ a, button {
     }
   }
 }
+
+/* ─── Hero clips side by side ───
+   Each clip fades into the dark hero background at its inner edges, so no hard
+   line shows and two faces never overlap. Phones show one clip. */
+@media (min-width: 768px) {
+  .hero-blend > * {
+    --in: #000;
+    --out: #000;
+    position: absolute;
+    inset-block: 0;
+    width: 36%;
+    -webkit-mask-image: linear-gradient(to right, var(--in), #000 20%, #000 80%, var(--out));
+    mask-image: linear-gradient(to right, var(--in), #000 20%, #000 80%, var(--out));
+  }
+  .hero-blend > :nth-child(1) { --out: transparent; }
+  .hero-blend > :nth-child(2) { --in: transparent; --out: transparent; left: 32%; }
+  .hero-blend > :nth-child(3) { --in: transparent; left: 64%; }
+}
+
+/* Photo strip: first photo lines up with the page container, the rest runs off the edge. */
+.strip-gutter {
+  --gutter: max(1rem, calc((100% - 72rem) / 2));
+  padding-inline: var(--gutter);
+  scroll-padding-inline: var(--gutter);
+}
+@media (min-width: 640px) {
+  .strip-gutter { --gutter: max(1.5rem, calc((100% - 72rem) / 2)); }
+}

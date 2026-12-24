@@ -90,7 +90,7 @@ export function CartDrawer() {
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center">
-                        <span className="text-[9px] uppercase tracking-label text-warm-gray/40">
+                        <span className="text-[11px] uppercase tracking-label text-warm-gray/40">
                           Photo
                         </span>
                       </div>
@@ -175,7 +175,7 @@ export function CartDrawer() {
             {/* Clear cart */}
             <button
               onClick={clearCart}
-              className="w-full text-[10px] uppercase tracking-label text-warm-gray hover:text-vermillion transition-colors py-2"
+              className="w-full text-[11px] uppercase tracking-label text-warm-gray hover:text-vermillion transition-colors py-2"
             >
               Clear bag
             </button>

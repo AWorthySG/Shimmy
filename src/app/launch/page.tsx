@@ -77,7 +77,7 @@ export default function LaunchPage() {
               <span className="font-serif text-4xl sm:text-6xl text-gold tabular-nums">
                 {String(block.value).padStart(2, '0')}
               </span>
-              <span className="mt-1 text-[10px] sm:text-xs uppercase tracking-label text-warm-gray/50">
+              <span className="mt-1 text-[11px] sm:text-xs uppercase tracking-label text-warm-gray/50">
                 {block.label}
               </span>
             </div>
@@ -126,7 +126,7 @@ export default function LaunchPage() {
               >
                 <div className="text-center px-4">
                   <div className="mx-auto w-10 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-2" />
-                  <p className="text-[9px] uppercase tracking-eyebrow text-warm-gray/40">
+                  <p className="text-[11px] uppercase tracking-eyebrow text-warm-gray/40">
                     Coming soon
                   </p>
                   <div className="mx-auto w-10 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-2" />

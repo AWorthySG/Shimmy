@@ -26,7 +26,7 @@ export default function AvailabilityPage() {
   return (
     <>
       {/* ─── Header ─── */}
-      <section className="bg-gradient-to-b from-cream-dark via-cream to-soft-white rice-paper py-16 sm:py-20 md:py-24 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark via-cream to-soft-white rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <AnimateOnScroll animation="fade-up">
           <p className="eyebrow">
             {t("nav.availability")}
@@ -41,7 +41,7 @@ export default function AvailabilityPage() {
       </section>
 
       {/* ─── Studio Hours ─── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <p className="eyebrow text-center">
@@ -55,12 +55,12 @@ export default function AvailabilityPage() {
           <div className="mt-10 space-y-4">
             {weekSchedule.map((item, i) => (
               <AnimateOnScroll key={item.day} animation="fade-up" delay={i * 100}>
-                <div className="flex items-center justify-between border border-vermillion/15 bg-cream/30 px-6 py-5 oriental-corner">
+                <div className="flex items-center justify-between border border-vermillion/15 bg-cream/30 px-6 py-5">
                   <div>
                     <p className="font-sans font-medium text-lg text-charcoal">{item.day}</p>
                     <p className="mt-1 text-sm text-warm-gray">{item.time}</p>
                   </div>
-                  <span className={`text-[10px] uppercase tracking-label px-3 py-1 border ${
+                  <span className={`text-[11px] uppercase tracking-label px-3 py-1 border ${
  item.available
  ?"text-jade border-jade/30 bg-jade/5"
  :"text-warm-gray border-warm-gray/20 bg-warm-gray/5"
@@ -75,7 +75,7 @@ export default function AvailabilityPage() {
       </section>
 
       {/* ─── Upcoming Available Slots ─── */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-3xl">
           <AnimateOnScroll animation="fade-up">
             <p className="eyebrow text-center">
@@ -89,19 +89,17 @@ export default function AvailabilityPage() {
             </p>
           </AnimateOnScroll>
 
-          {/* ─── Decorative divider ─── */}
-          <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {upcomingSlots.map((day, i) => (
               <AnimateOnScroll key={day.date} animation="fade-up" delay={i * 80}>
-                <div className="border border-vermillion/15 bg-soft-white/80 p-5 oriental-corner border-glow">
+                <div className="border border-vermillion/15 bg-soft-white/80 p-5 border-glow">
                   <p className="font-sans font-medium text-base text-charcoal">{day.date}</p>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {day.slots.map((slot) => (
                       <span
                         key={slot}
-                        className="text-[10px] uppercase tracking-button px-3 py-1.5 border border-vermillion/20 text-vermillion-dark bg-vermillion/5 hover:bg-vermillion hover:text-soft-white transition-colors cursor-pointer"
+                        className="text-[11px] uppercase tracking-button px-3 py-1.5 border border-vermillion/20 text-vermillion-dark bg-vermillion/5 hover:bg-vermillion hover:text-soft-white transition-colors cursor-pointer"
                       >
                         {slot}
                       </span>
@@ -115,9 +113,8 @@ export default function AvailabilityPage() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6 text-center">
         <AnimateOnScroll animation="fade-up">
-          <div className="mx-auto mb-6 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
             {t("cta.title.1")}{" "}

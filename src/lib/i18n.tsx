@@ -164,6 +164,7 @@ const zh: Record<string, string> = {
 
   // ─── Shop ───
   "shop.all": "全部",
+  "nails.shop.all": "查看全部美甲",
   "shop.add": "加入购物袋",
   "shop.added": "已添加！",
   "shop.back": "\u2190 返回",

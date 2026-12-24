@@ -264,7 +264,7 @@ export default function AdminPage() {
             >
               {label}
               {key === 'leads' && leadsTotal > 0 && (
-                <span className="ml-2 inline-flex items-center justify-center bg-vermillion/10 text-vermillion text-[10px] px-1.5 py-0.5 rounded-full">{leadsTotal}</span>
+                <span className="ml-2 inline-flex items-center justify-center bg-vermillion/10 text-vermillion text-[11px] px-1.5 py-0.5 rounded-full">{leadsTotal}</span>
               )}
             </button>
           ))}
@@ -315,7 +315,7 @@ export default function AdminPage() {
                     <span className="tag">
                       {b.service_name}
                     </span>
-                    <span className={`text-[10px] uppercase tracking-button px-2 py-0.5 border ${
+                    <span className={`text-[11px] uppercase tracking-button px-2 py-0.5 border ${
  b.status === 'confirmed' ? 'text-jade border-jade/20 bg-jade/5' :
  b.status === 'cancelled' ? 'text-error border-error/30 bg-error/5' :
  'text-gold border-gold/20 bg-gold/5'
@@ -435,7 +435,7 @@ export default function AdminPage() {
                 ].map((card) => (
                   <div key={card.label} className="border border-vermillion/15 bg-soft-white p-5 text-center">
                     <p className="font-serif text-2xl text-vermillion">{card.value}</p>
-                    <p className="mt-1 text-[10px] uppercase tracking-label text-warm-gray">{card.label}</p>
+                    <p className="mt-1 text-[11px] uppercase tracking-label text-warm-gray">{card.label}</p>
                   </div>
                 ))}
               </div>
@@ -451,8 +451,8 @@ export default function AdminPage() {
                       <table className="w-full">
                         <thead>
                           <tr className="border-b border-vermillion/10">
-                            <th className="text-left text-[10px] uppercase tracking-button text-warm-gray py-2">Page</th>
-                            <th className="text-right text-[10px] uppercase tracking-button text-warm-gray py-2">Count</th>
+                            <th className="text-left text-[11px] uppercase tracking-button text-warm-gray py-2">Page</th>
+                            <th className="text-right text-[11px] uppercase tracking-button text-warm-gray py-2">Count</th>
                           </tr>
                         </thead>
                         <tbody>
@@ -486,8 +486,8 @@ export default function AdminPage() {
                       <table className="w-full">
                         <thead>
                           <tr className="border-b border-vermillion/10">
-                            <th className="text-left text-[10px] uppercase tracking-button text-warm-gray py-2">Event</th>
-                            <th className="text-right text-[10px] uppercase tracking-button text-warm-gray py-2">Count</th>
+                            <th className="text-left text-[11px] uppercase tracking-button text-warm-gray py-2">Event</th>
+                            <th className="text-right text-[11px] uppercase tracking-button text-warm-gray py-2">Count</th>
                           </tr>
                         </thead>
                         <tbody>
@@ -542,12 +542,12 @@ export default function AdminPage() {
                 <table className="w-full border-collapse">
                   <thead>
                     <tr className="border-b border-vermillion/15">
-                      <th className="text-left text-[10px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Name</th>
-                      <th className="text-left text-[10px] uppercase tracking-label text-vermillion-dark py-3 pr-4">WhatsApp</th>
-                      <th className="text-left text-[10px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Email</th>
-                      <th className="text-left text-[10px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Style</th>
-                      <th className="text-left text-[10px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Date</th>
-                      <th className="text-right text-[10px] uppercase tracking-label text-vermillion-dark py-3">Action</th>
+                      <th className="text-left text-[11px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Name</th>
+                      <th className="text-left text-[11px] uppercase tracking-label text-vermillion-dark py-3 pr-4">WhatsApp</th>
+                      <th className="text-left text-[11px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Email</th>
+                      <th className="text-left text-[11px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Style</th>
+                      <th className="text-left text-[11px] uppercase tracking-label text-vermillion-dark py-3 pr-4">Date</th>
+                      <th className="text-right text-[11px] uppercase tracking-label text-vermillion-dark py-3">Action</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -578,7 +578,7 @@ export default function AdminPage() {
                           <p className="text-xs text-warm-gray">
                             {new Date(lead.created_at).toLocaleDateString('en-SG', { day: 'numeric', month: 'short', year: 'numeric' })}
                           </p>
-                          <p className="text-[10px] text-warm-gray/60">
+                          <p className="text-[11px] text-warm-gray/60">
                             {new Date(lead.created_at).toLocaleTimeString('en-SG', { hour: '2-digit', minute: '2-digit' })}
                           </p>
                         </td>

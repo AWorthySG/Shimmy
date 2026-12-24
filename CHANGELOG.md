@@ -19,6 +19,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The brows page is reorganised into six sections and is about 45% shorter on phones: hero with a result photo, services as photo-and-text rows linking to each service page, results and try-on side by side, swipeable testimonials, and booking with the FAQ beside it. The duplicate client counter, Google reviews block and closing banner are removed from this page.
 - The hero "Book now" button on the brows page now goes to the booking form on the same page instead of the contact page.
 - The stats row shows its real figures straight away instead of counting up from zero.
+- The three hero clips on the home and brows pages now fade softly into the background with no hard lines between them. The clips are recut without captions, app watermarks or logo cards.
+- Every section uses the same spacing, and the menu, headings, photo strips and footer share one left edge. The smallest text on the site is now 11px.
+- Brow services show a smaller, sharper photo beside the text. Questions about a service are on its own page instead of being repeated in every card.
+- The nails page shows its five collections in a two-and-three layout with no empty slot, and its questions now fold away.
+
+### Removed
+- Short lines above headings, dividers between sections and corner brackets on cards.
+- Sample Google reviews on the nails page. The section appears once real reviews are available.
+- The client counter on the nails page and the four round story buttons on the home page.
+- Empty photo and certificate frames on the About page, and the empty lip blush tile in the gallery.
+- The "notify me" email form on shop cards that already have an "Add to bag" button.
 
 ### Added
 - Brow-mapping selfie camera at `/brows/selfie`. It has a fixed green centre line, a mirrored pair of draggable yellow lines and two independent red lines. Head-pose and phone-level checks lock the shutter until the photo is straight. Accepted photos are sent to the artist's Telegram with a measurements file.

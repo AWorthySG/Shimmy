@@ -12,18 +12,17 @@ import BeforeAfterFeature from "@/components/BeforeAfterFeature";
    photo (from /public/images/brows/); the rest stay
    as gradient placeholders until more photos are added.
    ────────────────────────────────────────────── */
-type GalleryItem = { id: number; label: string; gradient: string; src?: string };
+type GalleryItem = { id: number; label: string; src: string };
 
 const galleryItems: GalleryItem[] = [
-  { id: 1, label: "Before and after", gradient: "from-vermillion/10 to-cream-dark", src: "/images/brows/brow-before-after-split.jpg" },
-  { id: 2, label: "New brows", gradient: "from-cream-dark to-jade/10", src: "/images/brows/brow-before-after-1.jpg" },
-  { id: 3, label: "Before and after", gradient: "from-jade/10 to-cream-dark", src: "/images/brows/brow-before-after-closeup.jpg" },
-  { id: 4, label: "Natural brows", gradient: "from-cream-dark to-vermillion/10", src: "/images/brows/brow-before-after-2.jpg" },
-  { id: 5, label: "Men's brows", gradient: "from-vermillion/10 to-cream-dark", src: "/images/brows/brow-before-after-mens.jpg" },
-  { id: 6, label: "Microblading", gradient: "from-cream-dark to-jade/10", src: "/images/brows/brow-result-hairstroke-soft.jpg" },
-  { id: 7, label: "Ombre Powder Brows", gradient: "from-jade/10 to-cream-dark", src: "/images/brows/brow-result-misty-1.jpg" },
-  { id: 8, label: "Lip Blush", gradient: "from-cream-dark to-vermillion/10" },
-  { id: 9, label: "Healed results", gradient: "from-vermillion/10 to-cream-dark", src: "/images/brows/brow-result-healed.jpg" },
+  { id: 1, label: "Before and after", src: "/images/brows/brow-before-after-split.jpg" },
+  { id: 2, label: "New brows", src: "/images/brows/brow-before-after-1.jpg" },
+  { id: 3, label: "Before and after", src: "/images/brows/brow-before-after-closeup.jpg" },
+  { id: 4, label: "Natural brows", src: "/images/brows/brow-before-after-2.jpg" },
+  { id: 5, label: "Men's brows", src: "/images/brows/brow-before-after-mens.jpg" },
+  { id: 6, label: "Microblading", src: "/images/brows/brow-result-hairstroke-soft.jpg" },
+  { id: 7, label: "Ombre Powder Brows", src: "/images/brows/brow-result-misty-1.jpg" },
+  { id: 9, label: "Healed results", src: "/images/brows/brow-result-healed.jpg" },
 ];
 
 /* ──────────────────────────────────────────────
@@ -47,9 +46,8 @@ export default function GalleryPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("gallery.tag")}
           </p>
@@ -62,64 +60,32 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      {/* Oriental divider */}
-      <div className="mx-auto my-8 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* Gallery grid — 1 col phone, 2 col tablet, 3 col desktop */}
       <BeforeAfterFeature tone="white" />
 
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
-          <div className="grid gap-3 sm:gap-4 grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:gap-4 grid-cols-2 lg:grid-cols-4">
             {galleryItems.map((item, i) => (
               <AnimateOnScroll key={item.id} animation="zoom-in" delay={i * 80}>
               <div
-                className="group relative aspect-square overflow-hidden bg-gradient-to-br border border-vermillion/10 card-lift hover:border-vermillion/30"
+                className="group relative aspect-[3/4] overflow-hidden bg-cream-dark border border-vermillion/10 card-lift hover:border-vermillion/30"
               >
-                {item.src ? (
-                  <>
-                    <Image
-                      src={item.src}
-                      alt={`${item.label}: eyebrow result by Shimmy`}
-                      fill
-                      sizes="(min-width: 1024px) 33vw, 50vw"
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    {/* Label revealed on hover */}
-                    <div className="absolute inset-0 flex flex-col items-center justify-center bg-charcoal/0 opacity-0 transition-all duration-500 group-hover:bg-charcoal/40 group-hover:opacity-100 px-4">
-                      <p className="font-sans font-medium text-base sm:text-lg text-soft-white text-center drop-shadow">
-                        {item.label}
-                      </p>
-                      <div className="mt-2 h-[1px] w-8 bg-soft-white" />
-                    </div>
-                  </>
-                ) : (
-                  <>
-                    {/* Gradient placeholder — add a `src` to show a real photo */}
-                    <div
-                      className={`absolute inset-0 bg-gradient-to-br ${item.gradient}`}
-                    />
-
-                    {/* Overlay content */}
-                    <div className="absolute inset-0 flex flex-col items-center justify-center transition-all duration-500 group-hover:bg-soft-white/80">
-                      {/* Default state */}
-                      <div className="flex flex-col items-center transition-all duration-500 group-hover:opacity-0">
-                        <ImageIcon className="h-8 w-8 text-vermillion/40" />
-                        <p className="mt-2 sm:mt-3 text-[9px] sm:text-xs uppercase tracking-label text-warm-gray px-2 text-center">
-                          {item.label}
-                        </p>
-                      </div>
-
-                      {/* Hover state */}
-                      <div className="absolute inset-0 flex flex-col items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100 px-4">
-                        <p className="font-sans font-medium text-base sm:text-lg text-charcoal text-center">
-                          {item.label}
-                        </p>
-                        <div className="mt-2 h-[1px] w-8 bg-vermillion" />
-                      </div>
-                    </div>
-                  </>
-                )}
+                  <Image
+                    src={item.src}
+                    alt={`${item.label}: eyebrow result by Shimmy`}
+                    fill
+                    sizes="(min-width: 1024px) 276px, 50vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  {/* Label revealed on hover */}
+                  <div className="absolute inset-0 flex flex-col items-center justify-center bg-charcoal/0 opacity-0 transition-all duration-500 group-hover:bg-charcoal/40 group-hover:opacity-100 px-4">
+                    <p className="font-sans font-medium text-base sm:text-lg text-soft-white text-center drop-shadow">
+                      {item.label}
+                    </p>
+                    <div className="mt-2 h-[1px] w-8 bg-soft-white" />
+                  </div>
               </div>
               </AnimateOnScroll>
             ))}
@@ -128,14 +94,11 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      {/* ─── Divider ─── */}
-      <div className="mx-auto my-4 sm:my-5 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* ─── Behind the Scenes Videos ─── */}
-      <section className="bg-cream py-10 sm:py-12 md:py-14 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll animation="fade-up" className="text-center mb-6 sm:mb-8">
-            <div className="mx-auto h-[2px] w-[50px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
             <p className="eyebrow">
               Behind the scenes
             </p>
@@ -158,14 +121,14 @@ export default function GalleryPage() {
                     ) : (
                       <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-cream-dark via-cream to-vermillion/5">
                         <ImageIcon className="h-8 w-8 text-vermillion/40" />
-                        <p className="mt-2 text-[9px] uppercase tracking-label text-warm-gray/60">
+                        <p className="mt-2 text-[11px] uppercase tracking-label text-warm-gray/60">
                           Coming soon
                         </p>
                       </div>
                     )}
                   </div>
                   <div className="p-3 text-center">
-                    <p className="text-[10px] uppercase tracking-label text-warm-gray">{clip.label}</p>
+                    <p className="text-[11px] uppercase tracking-label text-warm-gray">{clip.label}</p>
                   </div>
                 </div>
               </AnimateOnScroll>

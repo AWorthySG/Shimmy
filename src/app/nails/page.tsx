@@ -10,8 +10,7 @@ import { collections, products } from "@/lib/products";
 import { NailsWithIntro } from "@/components/nails-with-intro";
 import SeasonalBanner from "@/components/SeasonalBanner";
 import GoogleReviews from "@/components/GoogleReviews";
-import ClientCounter from "@/components/ClientCounter";
-import { TrailingArrow } from "@/components/icons";
+import { Plus, TrailingArrow } from "@/components/icons";
 import CinematicHero from "@/components/CinematicHero";
 import ShowcaseSection from "@/components/ShowcaseSection";
 import { NAIL_SHOWCASE } from "@/lib/showcase";
@@ -38,7 +37,7 @@ export default function NailsPage() {
           <>
             {t("nails.hero.title.1")}
             <br />
-            <em className="font-sans italic font-normal text-on-scrim/90">{t("nails.hero.title.2")}</em>
+            <em className="italic font-normal text-on-scrim/90">{t("nails.hero.title.2")}</em>
           </>
         }
         desc={t("nails.hero.desc")}
@@ -52,23 +51,20 @@ export default function NailsPage() {
       {/* ─── Seasonal Banner ─── */}
       <SeasonalBanner />
 
-      {/* ─── Divider ─── */}
-      <div className="mx-auto my-4 sm:my-5 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* ─── Collections Grid — with cinematic video cards ─── */}
-      <section className="bg-soft-white py-10 sm:py-12 md:py-14 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
-          <AnimateOnScroll animation="fade-up" className="text-center">
-            <div className="mx-auto h-[2px] w-[50px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
+          <AnimateOnScroll animation="fade-up">
             <p className="eyebrow">
               {t("nails.shop.tag")}
             </p>
-            <h2 className="mt-3 font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
+            <h2 className="mt-3 font-serif text-3xl text-charcoal md:text-4xl">
               {t("nails.shop.title")}
             </h2>
           </AnimateOnScroll>
 
-          <div className="mt-6 sm:mt-8 grid gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-4 sm:gap-5 md:mt-10 md:grid-cols-6 md:[&>*:nth-child(-n+2)]:col-span-3 md:[&>*:nth-child(n+3)]:col-span-2">
             <Stagger staggerMs={100} animation="fade-up">
               {collections.map((collection) => {
                 const src = collection.image;
@@ -79,7 +75,7 @@ export default function NailsPage() {
                 <Link
                   key={collection.handle}
                   href={`/nails/shop/${collection.handle}`}
-                  className="group oriental-corner card-lift border border-vermillion/15 bg-cream/50 overflow-hidden hover:border-vermillion/40"
+                  className="group block h-full overflow-hidden border border-vermillion/15 bg-cream/50 transition-colors hover:border-vermillion/40"
                 >
                   {/* Collection visual with immersive hover */}
                   <div className="relative w-full aspect-[3/2] bg-gradient-to-br from-cream-dark/50 via-cream to-vermillion/5 overflow-hidden">
@@ -89,7 +85,7 @@ export default function NailsPage() {
                         alt={collection.title}
                         fill
                         className="object-cover zoom-smooth"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        sizes="(max-width: 768px) 100vw, 50vw"
                       />
                     ) : isVideo && src ? (
                       <LazyVideo
@@ -100,7 +96,7 @@ export default function NailsPage() {
                       <div className="w-full h-full flex items-center justify-center">
                         <div className="text-center px-4">
                           <div className="mx-auto w-10 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-2" />
-                          <p className="text-[9px] uppercase tracking-eyebrow text-warm-gray/40">
+                          <p className="text-[11px] uppercase tracking-eyebrow text-warm-gray/40">
                             {collection.title}
                           </p>
                           <div className="mx-auto w-10 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-2" />
@@ -109,7 +105,7 @@ export default function NailsPage() {
                     )}
                     {/* Hover overlay with collection name */}
                     <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 flex items-end justify-center pb-4 z-10">
-                      <span className="text-[10px] uppercase tracking-label text-soft-white/90">
+                      <span className="text-[11px] uppercase tracking-label text-soft-white/90">
                         {t("nails.collection.view")}<TrailingArrow />
                       </span>
                     </div>
@@ -127,7 +123,6 @@ export default function NailsPage() {
                     <p className="mt-2 text-sm leading-relaxed text-charcoal-light">
                       {collection.description}
                     </p>
-                    <div className="mx-auto mt-4 h-[1px] w-6 bg-vermillion/30 transition-all duration-500 group-hover:w-10 group-hover:bg-vermillion" />
                   </div>
                 </Link>
                 );
@@ -135,12 +130,12 @@ export default function NailsPage() {
             </Stagger>
           </div>
 
-          <AnimateOnScroll animation="fade-up" delay={300} className="mt-6 sm:mt-8 text-center">
+          <AnimateOnScroll animation="fade-up" delay={300} className="mt-8">
             <Link
               href="/nails/shop"
               className="btn btn-primary btn-lg touch-target"
             >
-              {t("shop.all")}<TrailingArrow />
+              {t("nails.shop.all")}<TrailingArrow />
             </Link>
           </AnimateOnScroll>
         </div>
@@ -149,7 +144,7 @@ export default function NailsPage() {
       <ShowcaseSection titleKey="showcase.title.nails" items={NAIL_SHOWCASE} />
 
       {/* ─── Made by Hand — editorial lifestyle band ─── */}
-      <section className="bg-cream py-10 sm:py-12 md:py-14 px-4 sm:px-6">
+      <section className="bg-cream-dark py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto grid max-w-6xl items-center gap-6 sm:gap-8 md:grid-cols-2">
           <AnimateOnScroll animation="fade-right">
             <div className="relative aspect-[3/2] overflow-hidden bg-cream-dark">
@@ -157,7 +152,7 @@ export default function NailsPage() {
                 src="/images/nails/main-lifestyle-french-duo.jpg"
                 alt="Two handcrafted Nails by Shimmyhands sets styled with florals"
                 fill
-                className="object-cover ken-burns"
+                className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_55%,_rgba(46,51,40,0.15)_100%)] pointer-events-none" />
@@ -165,7 +160,6 @@ export default function NailsPage() {
           </AnimateOnScroll>
 
           <AnimateOnScroll animation="fade-left" delay={150}>
-            <div className="h-[2px] w-[50px] bg-gradient-to-r from-vermillion/60 to-transparent mb-3" />
             <p className="eyebrow">
               {t("shop.handcrafted.tag")}
             </p>
@@ -179,92 +173,27 @@ export default function NailsPage() {
         </div>
       </section>
 
-      {/* ─── Client Counter ─── */}
-      <ClientCounter />
-
-      {/* ─── Video Showcase — immersive gallery with hover reveals ─── */}
-      <section className="bg-soft-white py-10 sm:py-12 md:py-14 px-4 sm:px-6">
-        <div className="mx-auto max-w-6xl">
-          <AnimateOnScroll animation="fade-up" className="text-center mb-6 sm:mb-8">
-            <div className="mx-auto h-[2px] w-[50px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
-            <p className="eyebrow">
-              {t("nails.bts.tag")}
-            </p>
-            <h2 className="mt-3 font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
-              {t("nails.bts.title")}
-            </h2>
-          </AnimateOnScroll>
-
-          <div className="grid gap-3 sm:gap-4 grid-cols-2 lg:grid-cols-4">
-            <Stagger staggerMs={100} animation="fade-up">
-              {/* On-hand lifestyle photos with Ken Burns */}
-              <div className="group card-lift overflow-hidden border border-vermillion/10 bg-cream/30">
-                <div className="relative aspect-[3/4] overflow-hidden">
-                  <Image src="/images/nails/main-festive-mulled-wine.jpg" alt="Christmas Wishes festive set in Mulled Wine" fill className="object-cover ken-burns" sizes="(max-width: 768px) 50vw, 25vw" />
-                  {/* Hover overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-                </div>
-                <div className="p-3 text-center">
-                  <p className="text-[10px] uppercase tracking-label text-warm-gray">Christmas Wishes</p>
-                </div>
-              </div>
-              <div className="group card-lift overflow-hidden border border-vermillion/10 bg-cream/30">
-                <div className="relative aspect-[3/4] overflow-hidden">
-                  <Image src="/images/nails/main-yule-hexagon.jpg" alt="Yule Dreams burgundy crystal set on a rose-gold compact" fill className="object-cover ken-burns" style={{ animationDirection: "reverse" }} sizes="(max-width: 768px) 50vw, 25vw" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-                </div>
-                <div className="p-3 text-center">
-                  <p className="text-[10px] uppercase tracking-label text-warm-gray">Yule Dreams</p>
-                </div>
-              </div>
-              {/* Lifestyle videos with cinematic zoom */}
-              <div className="group card-lift overflow-hidden border border-vermillion/10 bg-cream/30">
-                <div className="relative aspect-[3/4] overflow-hidden video-vignette">
-                  <LazyVideo src="/videos/lifestyle-vid-1.mp4" poster="/videos/lifestyle-vid-1.jpg" className="w-full h-full object-cover video-cinematic" />
-                </div>
-                <div className="p-3 text-center">
-                  <p className="text-[10px] uppercase tracking-label text-warm-gray">The process</p>
-                </div>
-              </div>
-              <div className="group card-lift overflow-hidden border border-vermillion/10 bg-cream/30">
-                <div className="relative aspect-[3/4] overflow-hidden video-vignette">
-                  <LazyVideo src="/videos/lifestyle-vid-2.mp4" poster="/videos/lifestyle-vid-2.jpg" className="w-full h-full object-cover video-cinematic" style={{ animationDelay: "-5s" }} />
-                </div>
-                <div className="p-3 text-center">
-                  <p className="text-[10px] uppercase tracking-label text-warm-gray">Up close</p>
-                </div>
-              </div>
-            </Stagger>
-          </div>
-        </div>
-      </section>
-
       {/* ─── Google Reviews ─── */}
       <GoogleReviews />
 
       {/* ─── FAQ Section ─── */}
-      <section className="bg-cream py-10 sm:py-14 px-4 sm:px-6">
-        <div className="mx-auto max-w-3xl">
-          <div className="text-center mb-8">
-            <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
-            <p className="eyebrow">
-              {t("faq.tag")}
-            </p>
-            <h2 className="mt-4 font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
-              {t("faq.title")}
-            </h2>
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-5">
+            <p className="eyebrow">{t("faq.tag")}</p>
+            <h2 className="mt-3 font-serif text-3xl text-charcoal md:text-4xl">{t("faq.title")}</h2>
           </div>
-          {[
-            { q: "faq.nails.1.q", a: "faq.nails.1.a" },
-            { q: "faq.nails.2.q", a: "faq.nails.2.a" },
-            { q: "faq.nails.3.q", a: "faq.nails.3.a" },
-            { q: "faq.nails.4.q", a: "faq.nails.4.a" },
-          ].map((faq) => (
-            <div key={faq.q} className="border-b border-vermillion/10 py-4 sm:py-5">
-              <p className="text-sm sm:text-base font-medium text-charcoal">{t(faq.q)}</p>
-              <p className="mt-2 text-sm leading-relaxed text-charcoal-light">{t(faq.a)}</p>
-            </div>
-          ))}
+          <div className="divide-y divide-vermillion/15 border-y border-vermillion/15 lg:col-span-7">
+            {[1, 2, 3, 4].map((n) => (
+              <details key={n} className="group py-4">
+                <summary className="flex cursor-pointer list-none justify-between gap-4 font-medium text-charcoal">
+                  {t(`faq.nails.${n}.q`)}
+                  <Plus className="mt-1 h-4 w-4 shrink-0 text-vermillion transition-transform group-open:rotate-45" />
+                </summary>
+                <p className="mt-3 text-sm leading-relaxed text-charcoal-light">{t(`faq.nails.${n}.a`)}</p>
+              </details>
+            ))}
+          </div>
         </div>
         {/* FAQ JSON-LD structured data for rich snippets */}
         <script
@@ -291,12 +220,9 @@ export default function NailsPage() {
         />
       </section>
 
-      {/* ─── Divider ─── */}
-      <div className="mx-auto my-4 sm:my-5 h-px w-16 bg-vermillion/30" aria-hidden="true" />
 
       {/* ─── CTA Banner ─── */}
-      <section className="relative overflow-hidden bg-gradient-to-r from-cream-dark via-cream to-cream-dark gradient-animate py-10 sm:py-12 px-4 sm:px-6 text-center">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--vermillion)_0%,_transparent_70%)] opacity-5" />
+      <section className="bg-cream-dark py-16 sm:py-20 px-4 sm:px-6 text-center">
 
         <AnimateOnScroll animation="zoom-in" className="relative z-10 mx-auto max-w-2xl">
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal md:text-4xl">
@@ -311,7 +237,7 @@ export default function NailsPage() {
               href="https://wa.me/6589308973"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-primary btn-lg animate-pulse-gold w-full sm:w-auto touch-target"
+              className="btn btn-primary btn-lg w-full sm:w-auto touch-target"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />

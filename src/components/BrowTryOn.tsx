@@ -513,7 +513,6 @@ function HelpOverlay({
     <div className="mx-auto max-w-4xl mb-8 border border-vermillion/20 bg-cream px-5 py-6 sm:px-8 sm:py-7">
       <div className="flex items-start justify-between gap-4 flex-col sm:flex-row">
         <div className="flex-1 w-full">
-          <div className="h-[2px] w-[40px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
           <h3 className="font-sans font-medium text-lg sm:text-xl text-vermillion-dark">
             {t("tryon.help.title")}
           </h3>
@@ -1178,7 +1177,6 @@ export default function BrowTryOn() {
  :"border-vermillion/30 hover:border-vermillion/60"
  }`}
           >
-            <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
             <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
               {t("tryon.upload.title")}
             </h2>
@@ -1229,7 +1227,7 @@ export default function BrowTryOn() {
             )}
           </div>
 
-          <p className="mt-6 text-center text-xs text-warm-gray italic">
+          <p className="mt-6 text-center text-xs text-warm-gray">
             {t("tryon.tip")}
           </p>
 
@@ -1272,7 +1270,6 @@ export default function BrowTryOn() {
       {/* ─── No Face Step ─── */}
       {step === "noface" && (
         <div className="mx-auto max-w-md text-center py-16">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <h2 className="font-serif text-xl sm:text-2xl text-charcoal">
             {t("tryon.noface")}
           </h2>
@@ -1304,7 +1301,7 @@ export default function BrowTryOn() {
           <div className="grid gap-6 sm:gap-8 lg:grid-cols-[1.4fr_1fr]">
             {/* Canvas column */}
             <div>
-              <p className="text-xs text-vermillion-dark italic mb-3">
+              <p className="text-xs text-vermillion-dark mb-3">
                 {t("tryon.tip")}
               </p>
               <div
@@ -1367,7 +1364,7 @@ export default function BrowTryOn() {
                 {abMode && (
                   <>
                     <div className="pointer-events-none absolute inset-y-0 left-0 w-1/2 flex flex-col">
-                      <div className="m-2 self-start bg-charcoal/70 text-soft-white text-[10px] uppercase tracking-label px-2 py-1">
+                      <div className="m-2 self-start bg-charcoal/70 text-soft-white text-[11px] uppercase tracking-label px-2 py-1">
                         {t("tryon.ab.left")}
                         {styleA && (
                           <span className="ml-2 normal-case tracking-normal">
@@ -1389,7 +1386,7 @@ export default function BrowTryOn() {
                       )}
                     </div>
                     <div className="pointer-events-none absolute inset-y-0 right-0 w-1/2 flex flex-col">
-                      <div className="m-2 self-end bg-charcoal/70 text-soft-white text-[10px] uppercase tracking-label px-2 py-1">
+                      <div className="m-2 self-end bg-charcoal/70 text-soft-white text-[11px] uppercase tracking-label px-2 py-1">
                         {t("tryon.ab.right")}
                         {styleB && (
                           <span className="ml-2 normal-case tracking-normal">
@@ -1480,31 +1477,31 @@ export default function BrowTryOn() {
  }`}
                       >
                         {style.isPopular && (
-                          <span className="absolute top-1 right-1 bg-vermillion text-soft-white text-[8px] uppercase tracking-button px-1.5 py-0.5 z-10">
+                          <span className="absolute top-1 right-1 bg-vermillion text-soft-white text-[11px] uppercase tracking-button px-1.5 py-0.5 z-10">
                             {t("tryon.popular.badge")}
                           </span>
                         )}
                         {slot && (
-                          <span className="absolute top-1 left-1 bg-charcoal text-soft-white text-[8px] uppercase tracking-button px-1.5 py-0.5 z-10">
+                          <span className="absolute top-1 left-1 bg-charcoal text-soft-white text-[11px] uppercase tracking-button px-1.5 py-0.5 z-10">
                             {slot}
                           </span>
                         )}
                         <div className="aspect-[2/1] bg-cream-dark/30 flex items-center justify-center p-1">
                           <StylePreview style={style} color={colorOverride} />
                         </div>
-                        <p className="mt-2 text-[10px] leading-tight text-charcoal font-medium">
+                        <p className="mt-2 text-[11px] leading-tight text-charcoal font-medium">
                           {t(style.nameKey)}
                         </p>
-                        <p className="mt-1 text-[9px] leading-snug text-charcoal-light">
+                        <p className="mt-1 text-[11px] leading-snug text-charcoal-light">
                           {t(style.descKey)}
                         </p>
-                        <p className="mt-1.5 text-[10px] uppercase tracking-button text-vermillion-dark font-medium">
+                        <p className="mt-1.5 text-[11px] uppercase tracking-button text-vermillion-dark font-medium">
                           {t("tryon.price.from")} S${style.priceFrom}
                         </p>
-                        <p className="text-[9px] leading-tight text-warm-gray">
+                        <p className="text-[11px] leading-tight text-warm-gray">
                           {style.triedThisMonth} {t("tryon.tried.this.month")}
                         </p>
-                        <p className="mt-1 text-[9px] leading-tight text-charcoal-light">
+                        <p className="mt-1 text-[11px] leading-tight text-charcoal-light">
                           {t("tryon.longevity.label")}: {t(style.longevityKey)}
                         </p>
                       </button>
@@ -1847,7 +1844,6 @@ function SaveLookModal({
       maxWidthClass="max-w-[420px]"
     >
       <form onSubmit={handleSubmit} className="p-6 sm:p-8">
-        <div className="h-[2px] w-[40px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
         <h2 className="font-sans font-medium text-xl text-charcoal">
           {t("tryon.save.title")}
         </h2>
@@ -2053,7 +2049,6 @@ function CameraModal({
       maxWidthClass="max-w-[520px]"
     >
       <div className="p-5 sm:p-6">
-        <div className="h-[2px] w-[40px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-3" />
         <h2 className="font-sans font-medium text-xl text-charcoal">
           {t("tryon.camera.title")}
         </h2>
@@ -2242,13 +2237,12 @@ function QuizModal({
           <button
             type="button"
             onClick={onClose}
-            className="text-[10px] uppercase tracking-label text-charcoal-light hover:text-vermillion transition-colors"
+            className="text-[11px] uppercase tracking-label text-charcoal-light hover:text-vermillion transition-colors"
           >
             {t("tryon.quiz.skip")}
           </button>
         </div>
 
-        <div className="h-[2px] w-[40px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mt-3 mb-3" />
 
         {!isResult && current && (
           <>
@@ -2328,13 +2322,13 @@ function QuizModal({
                   <p className="mt-2 text-[11px] leading-tight text-charcoal font-medium">
                     {t(s.nameKey)}
                   </p>
-                  <p className="mt-1 text-[10px] text-vermillion-dark uppercase tracking-button">
+                  <p className="mt-1 text-[11px] text-vermillion-dark uppercase tracking-button">
                     {t("tryon.price.from")} S${s.priceFrom}
                   </p>
                   <button
                     type="button"
                     onClick={() => onPickStyle(s.id)}
-                    className="mt-auto bg-vermillion px-3 py-2 text-[10px] uppercase tracking-label text-soft-white hover:bg-vermillion-dark transition-colors"
+                    className="mt-auto bg-vermillion px-3 py-2 text-[11px] uppercase tracking-label text-soft-white hover:bg-vermillion-dark transition-colors"
                   >
                     {t("tryon.quiz.result.try")}
                   </button>

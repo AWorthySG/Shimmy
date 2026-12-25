@@ -13,27 +13,6 @@ interface Review {
   service_type?: string
 }
 
-const PLACEHOLDER_REVIEWS: Review[] = [
-  {
-    author_name: 'Sarah L.',
-    rating: 5,
-    text: 'The nano brows look so natural! Abigail is incredibly skilled.',
-    service_type: 'Nano Brows',
-  },
-  {
-    author_name: 'Michelle T.',
-    rating: 5,
-    text: 'Best press-on nails I\'ve ever tried. The 3D designs are stunning.',
-    service_type: 'Press-On Nails',
-  },
-  {
-    author_name: 'Rachel K.',
-    rating: 5,
-    text: 'My ombre brows turned out perfect. The whole process was so comfortable.',
-    service_type: 'Ombre Brows',
-  },
-]
-
 function StarRating({ rating }: { rating: number }) {
   return (
     <div className="flex gap-0.5">
@@ -50,27 +29,19 @@ export default function GoogleReviews() {
 
   useEffect(() => {
     fetch('/api/reviews')
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.reviews && data.reviews.length > 0) {
-          setReviews(data.reviews)
-        } else {
-          setReviews(PLACEHOLDER_REVIEWS)
-        }
-      })
-      .catch(() => {
-        setReviews(PLACEHOLDER_REVIEWS)
-      })
+      .then((res) => (res.ok ? res.json() : { reviews: [] }))
+      .then((data) => setReviews(data.reviews ?? []))
+      .catch(() => setReviews([]))
   }, [])
 
-  const displayReviews = reviews.length > 0 ? reviews : PLACEHOLDER_REVIEWS
+  // Shown only when there are real reviews to show.
+  if (reviews.length === 0) return null
 
   return (
     <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t('reviews.tag')}
           </p>
@@ -91,13 +62,13 @@ export default function GoogleReviews() {
 
         {/* Reviews Grid */}
         <div className="grid gap-6 sm:gap-8 md:grid-cols-3">
-          {displayReviews.slice(0, 3).map((review, i) => (
+          {reviews.slice(0, 3).map((review, i) => (
             <div
               key={review.id ?? i}
               className="border border-vermillion/15 bg-soft-white p-6 sm:p-8 hover:border-vermillion/30 transition-colors"
             >
               <StarRating rating={review.rating} />
-              <p className="mt-4 text-sm italic leading-relaxed text-charcoal-light">
+              <p className="mt-4 text-sm leading-relaxed text-charcoal-light">
                 &ldquo;{review.text}&rdquo;
               </p>
               <div className="mt-5 border-t border-vermillion/15 pt-4 flex items-center justify-between">

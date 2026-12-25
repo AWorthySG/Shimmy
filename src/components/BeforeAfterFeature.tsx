@@ -7,7 +7,7 @@ import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 export default function BeforeAfterFeature({ tone = "cream" }: { tone?: "cream" | "white" }) {
   const { t } = useI18n();
   return (
-    <section className={`${tone === "cream" ? "bg-cream" : "bg-soft-white"} py-14 sm:py-20 px-4 sm:px-6`}>
+    <section className={`${tone === "cream" ? "bg-cream" : "bg-soft-white"} py-16 sm:py-20 px-4 sm:px-6`}>
       <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-12 md:gap-14">
         <div className="reveal md:col-span-5">
           <p className="eyebrow">{t("ba.tag")}</p>

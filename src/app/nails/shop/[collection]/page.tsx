@@ -47,7 +47,7 @@ function ProductCard({ product }: { product: Product }) {
           <div className="w-full h-full flex items-center justify-center">
             <div className="text-center px-4">
               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-2" />
-              <p className="text-[9px] uppercase tracking-eyebrow text-warm-gray/40">
+              <p className="text-[11px] uppercase tracking-eyebrow text-warm-gray/40">
                 {product.title}
               </p>
               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-2" />
@@ -116,7 +116,6 @@ export default function CollectionPage() {
             <LeadingArrow />{t("shop.back.shop")}
           </Link>
 
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal tracking-wide">
             {collection.title}
           </h1>
@@ -133,7 +132,7 @@ export default function CollectionPage() {
       </section>
 
       {/* ─── Product Grid ─── */}
-      <section className="bg-soft-white py-10 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
             <Stagger staggerMs={100} animation="fade-up">

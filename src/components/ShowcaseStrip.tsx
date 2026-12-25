@@ -25,10 +25,10 @@ export default function ShowcaseStrip({ items, label }: { items: ShowcaseItem[];
     <div className="relative" role="region" aria-label={label}>
       <ul
         ref={track}
-        className="no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-4 px-4 sm:gap-4 sm:scroll-px-6 sm:px-6"
+        className="strip-gutter no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto sm:gap-4"
       >
         {items.map((item, i) => (
-          <li key={item.src} className="w-[72%] shrink-0 snap-start sm:w-[42%] lg:w-[28%]">
+          <li key={item.src} className="w-[72%] shrink-0 snap-start sm:w-[36%] lg:w-[17.25rem]">
             <Link href={item.href} className="group block">
               <div className="reveal-mask relative aspect-[3/4] overflow-hidden bg-cream-dark">
                 <Image
@@ -36,18 +36,18 @@ export default function ShowcaseStrip({ items, label }: { items: ShowcaseItem[];
                   alt={item.alt}
                   fill
                   loading={i < 3 ? "eager" : "lazy"}
-                  sizes="(max-width: 640px) 72vw, (max-width: 1024px) 42vw, 28vw"
+                  sizes="(max-width: 640px) 72vw, (max-width: 1024px) 36vw, 276px"
                   className="object-cover"
                 />
               </div>
-              <p className="mt-3 text-[10px] uppercase tracking-label text-warm-gray group-hover:text-vermillion-dark">
+              <p className="mt-3 text-[11px] uppercase tracking-label text-warm-gray group-hover:text-vermillion-dark">
                 {item.caption}
               </p>
             </Link>
           </li>
         ))}
       </ul>
-      <div className="mx-auto mt-6 hidden max-w-6xl justify-end gap-2 px-6 sm:flex">
+      <div className="mx-auto mt-6 hidden max-w-[75rem] justify-end gap-2 px-6 sm:flex">
         <button type="button" onClick={() => scrollBy(-1)} className="btn btn-outline btn-sm" aria-label="Previous photos">
           <ArrowLeft className="h-4 w-4" />
         </button>

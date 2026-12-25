@@ -45,11 +45,12 @@ draws.
 
 | Role | Font | Token | Notes |
 |---|---|---|---|
-| Display | Italiana | `font-serif` / `--font-display` | Page titles and section headings at `text-2xl` and up; never bold |
-| Small headings, card titles | Lora 500 | `font-sans font-medium` | Any heading below `text-2xl` |
-| Body and UI | Lora | `font-sans` / `--font-body` | Default on `body` |
+| Display | Newsreader 400 | `font-serif` / `--font-display` | Page titles and section headings at `text-2xl` and up; never bold |
+| Small headings, card titles | Figtree 500 | `font-sans font-medium` | Any heading below `text-2xl` |
+| Body and UI | Figtree | `font-sans` / `--font-body` | Default on `body` |
 
-Italiana is thin and loses legibility below about 24px, so it is kept for large type. The
+Newsreader is kept for large type, and Figtree carries everything read at small sizes. Italics are
+used only for the second line of a hero title, in Newsreader. The
 audit rule `small-display-font` flags `font-serif` without a `text-2xl` or larger size. The
 Shimmy wordmark, the seal and the intro animations are exempt.
 
@@ -136,18 +137,26 @@ hidden in browsers that lack scroll-driven animations.
 | `reveal-mask` | Image frame opens out and the photo settles from a slight zoom |
 | `parallax` | The photo inside drifts slower than the page |
 | `hero-zoom` | Hero media settles from a 108% zoom over 14 seconds |
+| `hero-blend` | Three hero clips side by side, each fading into the dark background at its inner edges |
 
 Components: `CinematicHero` (full-screen video hero), `BeforeAfterSlider` (drag to compare;
 expects one photo with "before" on the top half and "after" on the bottom half),
 `ShowcaseStrip` / `ShowcaseSection` (swipeable photo strip). Pages fade in after a
 client-side navigation (`src/app/template.tsx`); the first page load does not.
+Hero clips live in `public/videos/hero/` and are cut without captions, app watermarks or logo cards.
 
 ## 4. Shape, spacing and touch
 
 - **Corners:** square for buttons, fields, tags, chips and cards. `rounded-full`
   only for circular icon buttons, avatars and dots.
-- **Section padding:** `py-14 sm:py-20` for standard bands, `py-16 sm:py-20 md:py-24`
-  for feature sections; horizontal `px-4 sm:px-6`.
+- **Section padding:** `py-16 sm:py-20`, horizontal `px-4 sm:px-6`, for every section.
+- **Page width:** content is 72rem wide. Use `max-w-6xl` when the padding sits on the
+  section and `max-w-[75rem]` when it sits on the same element, so left edges line up.
+- **Ornaments:** none. No short lines above headings, dividers between sections or corner
+  brackets on cards. Spacing and background colour separate sections.
+- **Smallest text:** 11px.
+- **Empty slots:** leave a section or photo out until the real content exists. Do not show
+  placeholder frames, sample reviews or invented figures.
 - **Touch targets:** every tappable control is at least 44 × 44 px (`touch-target`,
   `min-h-11 min-w-11`, or a `btn`).
 
@@ -162,7 +171,7 @@ client-side navigation (`src/app/template.tsx`); the first page load does not.
 
 `npm run audit:design` scans every page and component for default-palette colours, raw
 hex values, off-scale letter-spacing, rounded corners on square components, hand-styled
-buttons, text inputs without `field`, Italiana below `text-2xl` and text characters used
+buttons, text inputs without `field`, Newsreader below `text-2xl` and text characters used
 as icons. `npm test` runs the same scan, so a pull
 request that breaks a rule fails its tests. The exceptions above are listed in
 `scripts/audit-design-system.mjs`.

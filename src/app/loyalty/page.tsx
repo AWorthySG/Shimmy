@@ -77,9 +77,8 @@ export default function LoyaltyPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t('loyalty.tag')}
           </p>
@@ -93,7 +92,7 @@ export default function LoyaltyPage() {
       </section>
 
       {/* Reward tiers */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center font-serif text-2xl sm:text-3xl text-charcoal mb-10">
             {t('loyalty.tiers.title')}
@@ -104,7 +103,7 @@ export default function LoyaltyPage() {
                 <div className="mx-auto w-12 h-12 border-2 border-gold/40 flex items-center justify-center mb-4">
                   <span className="font-sans font-medium text-xl text-gold">{visits}</span>
                 </div>
-                <p className="text-[10px] uppercase tracking-label text-vermillion-dark mb-2">
+                <p className="text-[11px] uppercase tracking-label text-vermillion-dark mb-2">
                   {visits} {t('loyalty.tier.visits')}
                 </p>
                 <p className="font-sans font-medium text-lg text-charcoal">
@@ -117,7 +116,7 @@ export default function LoyaltyPage() {
       </section>
 
       {/* Phone lookup */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-md">
           <div className="border border-vermillion/15 bg-soft-white p-6 sm:p-8">
             <h2 className="font-sans font-medium text-xl text-charcoal text-center mb-6">
@@ -171,7 +170,7 @@ export default function LoyaltyPage() {
               {/* Stats */}
               <div className="border border-vermillion/15 bg-soft-white p-6">
                 <div className="text-center mb-6">
-                  <p className="text-[10px] uppercase tracking-label text-vermillion-dark mb-1">
+                  <p className="text-[11px] uppercase tracking-label text-vermillion-dark mb-1">
                     {t('loyalty.total.visits')}
                   </p>
                   <p className="font-serif text-4xl text-charcoal">{result.total}</p>
@@ -179,7 +178,7 @@ export default function LoyaltyPage() {
 
                 {/* Progress bar */}
                 <div className="mb-4">
-                  <div className="flex justify-between text-[10px] uppercase tracking-button text-warm-gray mb-2">
+                  <div className="flex justify-between text-[11px] uppercase tracking-button text-warm-gray mb-2">
                     <span>{t('loyalty.progress.current')}</span>
                     <span>
                       {result.visitsToNext} {t('loyalty.progress.to.next')}

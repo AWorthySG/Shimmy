@@ -62,10 +62,10 @@ export default function BeforeAfterSlider({
         </span>
       </div>
 
-      <span className="pointer-events-none absolute left-3 top-3 bg-scrim/60 px-2 py-1 text-[10px] uppercase tracking-label text-on-scrim">
+      <span className="pointer-events-none absolute left-3 top-3 bg-scrim/60 px-2 py-1 text-[11px] uppercase tracking-label text-on-scrim">
         {beforeLabel}
       </span>
-      <span className="pointer-events-none absolute right-3 top-3 bg-scrim/60 px-2 py-1 text-[10px] uppercase tracking-label text-on-scrim">
+      <span className="pointer-events-none absolute right-3 top-3 bg-scrim/60 px-2 py-1 text-[11px] uppercase tracking-label text-on-scrim">
         {afterLabel}
       </span>
 

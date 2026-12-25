@@ -1,6 +1,6 @@
 import { SITE_URL, SITE_NAME } from "@/lib/seo";
 import type { Metadata, Viewport } from "next";
-import { Italiana, Lora } from "next/font/google";
+import { Figtree, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
@@ -13,18 +13,18 @@ import CookieConsent from "@/components/CookieConsent";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import PageViewTracker from "@/components/PageViewTracker";
 
-const italiana = Italiana({
+// `opsz` lets the headings use the finer display cut at large sizes.
+const newsreader = Newsreader({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
   display: "swap",
 });
 
-const lora = Lora({
+const figtree = Figtree({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -100,7 +100,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${italiana.variable} ${lora.variable} h-full antialiased`}
+      className={`${newsreader.variable} ${figtree.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col safe-bottom">
         <script

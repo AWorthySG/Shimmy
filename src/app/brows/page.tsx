@@ -73,16 +73,16 @@ export default function Home() {
       {/* 1. Hero: three brow clips behind the headline */}
       <CinematicHero
         clips={[
-          { src: "/videos/brows/brow-mapping.mp4", poster: "/videos/brows/brow-mapping.jpg", alt: "Brow mapping before a session" },
-          { src: "/videos/brows/the-artistry.mp4", poster: "/videos/brows/the-artistry.jpg", alt: "Brow artistry at Shimmy" },
-          { src: "/videos/brows/the-reveal.mp4", poster: "/videos/brows/the-reveal.jpg", alt: "A client seeing her new brows" },
+          { src: "/videos/hero/mapping.mp4", poster: "/videos/hero/mapping.jpg", alt: "Brow mapping before a session" },
+          { src: "/videos/hero/artistry.mp4", poster: "/videos/hero/artistry.jpg", alt: "Brow artistry at Shimmy" },
+          { src: "/videos/hero/reveal.mp4", poster: "/videos/hero/reveal.jpg", alt: "A client seeing her new brows" },
         ]}
         eyebrow={t("hero.tag")}
         title={
           <>
             {t("hero.title.1")}
             <br />
-            <em className="font-sans italic font-normal text-on-scrim/90">{t("hero.title.2")}</em>
+            <em className="italic font-normal text-on-scrim/90">{t("hero.title.2")}</em>
           </>
         }
         desc={t("hero.desc")}
@@ -100,7 +100,7 @@ export default function Home() {
       />
 
       {/* 2. Services: one row each, photo beside text */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll animation="fade-up" className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -147,7 +147,7 @@ export default function Home() {
       </section>
 
       {/* 3. Results: drag-to-compare slider beside the try-on */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-12 md:gap-14">
           <div className="reveal md:order-2 md:col-span-5">
             <p className="eyebrow">{t("results.tag")}</p>
@@ -166,7 +166,7 @@ export default function Home() {
               <Link href="/brows/try-on" className="btn btn-secondary mt-5 touch-target">
                 {t("tryon.discover.cta")}<TrailingArrow />
               </Link>
-              <p className="mt-4 text-[10px] uppercase tracking-label text-vermillion-dark">
+              <p className="mt-4 text-[11px] uppercase tracking-label text-vermillion-dark">
                 <Sparkle className="mr-2 inline-block h-3 w-3 align-[-0.1em]" />
                 {t("tryon.upload.privacy")}
               </p>
@@ -190,7 +190,7 @@ export default function Home() {
 
       {/* 4. Testimonials: swipe on phones, three columns on desktop */}
       <section className="bg-soft-white py-14 sm:py-20">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-[75rem]">
           <AnimateOnScroll animation="fade-up" className="px-4 sm:px-6">
             <p className="eyebrow">{t("testimonials.tag")}</p>
             <h2 className="mt-3 font-serif text-3xl text-charcoal md:text-4xl">{t("testimonials.title")}</h2>
@@ -207,7 +207,7 @@ export default function Home() {
                     <Star key={i} className="h-3.5 w-3.5" />
                   ))}
                 </div>
-                <blockquote className="mt-4 flex-1 text-sm italic leading-relaxed text-charcoal-light">
+                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-charcoal-light">
                   &ldquo;{item.text}&rdquo;
                 </blockquote>
                 <div className="mt-6 flex items-center gap-3 border-t border-vermillion/15 pt-5">
@@ -216,7 +216,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-button font-medium text-vermillion-dark">{item.name}</p>
-                    <p className="mt-0.5 text-[10px] uppercase tracking-button text-warm-gray">{item.service}</p>
+                    <p className="mt-0.5 text-[11px] uppercase tracking-button text-warm-gray">{item.service}</p>
                   </div>
                 </div>
               </li>
@@ -226,7 +226,7 @@ export default function Home() {
       </section>
 
       {/* 5. Booking with the FAQ beside it */}
-      <section id="book" className="scroll-mt-20 bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section id="book" className="scroll-mt-20 bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
             <AnimateOnScroll animation="fade-up" className="mb-8">

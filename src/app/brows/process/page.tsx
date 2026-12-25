@@ -46,7 +46,7 @@ function TimelineItem({
         <div className="flex items-baseline gap-3 flex-wrap">
           <h3 className="font-sans font-medium text-lg sm:text-xl text-charcoal">{title}</h3>
           {time && (
-            <span className="text-[10px] sm:text-xs uppercase tracking-button text-warm-gray">
+            <span className="text-[11px] sm:text-xs uppercase tracking-button text-warm-gray">
               {time}
             </span>
           )}
@@ -63,9 +63,8 @@ export default function ProcessPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-14 sm:py-20 px-4 sm:px-6 text-center">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("process.tag")}
           </p>
@@ -76,7 +75,7 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── PHASE 1: Before Your Appointment ───────────── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <PhaseDivider label={t("process.phase.1")} />
@@ -120,7 +119,7 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── PHASE 2: At the Studio ───────────── */}
-      <section className="bg-cream py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <PhaseDivider label={t("process.phase.2")} />
@@ -151,7 +150,7 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── PHASE 3: Your Healing Journey ───────────── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <PhaseDivider label={t("process.phase.3")} />
@@ -177,19 +176,19 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── PHASE 4: The Touch-Up ───────────── */}
-      <section className="bg-cream-dark py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-cream-dark py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <PhaseDivider label={t("process.phase.4")} />
           </AnimateOnScroll>
 
           <AnimateOnScroll animation="fade-up" delay={50}>
-            <div className="mt-10 border border-vermillion/15 bg-soft-white/60 p-6 sm:p-8 oriental-corner">
+            <div className="mt-10 border border-vermillion/15 bg-soft-white/60 p-6 sm:p-8">
               <div className="flex items-baseline gap-3 flex-wrap">
                 <h2 className="font-serif text-xl sm:text-2xl text-charcoal">
                   {t("process.touchup.title")}
                 </h2>
-                <span className="text-[10px] sm:text-xs uppercase tracking-button text-warm-gray">
+                <span className="text-[11px] sm:text-xs uppercase tracking-button text-warm-gray">
                   {t("process.touchup.time")}
                 </span>
               </div>
@@ -202,7 +201,7 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── PHASE 5: Long-Term Care ───────────── */}
-      <section className="bg-soft-white py-14 sm:py-20 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
           <AnimateOnScroll animation="fade-up">
             <PhaseDivider label={t("process.phase.5")} />
@@ -249,7 +248,7 @@ export default function ProcessPage() {
       </section>
 
       {/* ───────────── CTA ───────────── */}
-      <section className="bg-cream py-12 sm:py-16 px-4 sm:px-6 text-center">
+      <section className="bg-cream py-16 sm:py-20 px-4 sm:px-6 text-center">
         <div className="mx-auto max-w-2xl">
           <h2 className="font-serif text-xl sm:text-2xl text-charcoal md:text-3xl">
             {t("process.cta")}

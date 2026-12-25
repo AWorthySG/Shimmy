@@ -51,10 +51,10 @@ export default function SizeGuide() {
             <table className="w-full text-sm mb-6">
               <thead>
                 <tr className="border-b border-vermillion/20">
-                  <th className="text-left text-[10px] uppercase tracking-button text-vermillion-dark py-2">
+                  <th className="text-left text-[11px] uppercase tracking-button text-vermillion-dark py-2">
                     Size
                   </th>
-                  <th className="text-left text-[10px] uppercase tracking-button text-vermillion-dark py-2">
+                  <th className="text-left text-[11px] uppercase tracking-button text-vermillion-dark py-2">
                     Width (mm)
                   </th>
                 </tr>

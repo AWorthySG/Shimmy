@@ -105,6 +105,7 @@ export const en: Record<string, string> = {
 
   // ─── Shop ───
   "shop.all": "All",
+  "nails.shop.all": "Shop all nails",
   "shop.add": "Add to bag",
   "shop.added": "Added!",
   "shop.back": "\u2190 Back",

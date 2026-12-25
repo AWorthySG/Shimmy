@@ -25,7 +25,7 @@ export default function ServicePage({ params }: { params: Promise<{ service: str
 
   return (
     <>
-      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-12 sm:py-16 px-4 sm:px-6">
+      <section className="bg-gradient-to-b from-cream-dark to-cream rice-paper py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-3xl">
           <Link href="/brows/services" className="text-xs uppercase tracking-button text-vermillion-dark hover:text-vermillion">
             <LeadingArrow />{t("svcpage.detail.back")}
@@ -40,7 +40,7 @@ export default function ServicePage({ params }: { params: Promise<{ service: str
               [t("compare.longevity"), t(k.longevity)],
             ].map(([label, value]) => (
               <div key={label} className="border border-vermillion/15 bg-soft-white/70 px-2 py-3">
-                <dt className="text-[10px] uppercase tracking-label text-warm-gray">{label}</dt>
+                <dt className="text-[11px] uppercase tracking-label text-warm-gray">{label}</dt>
                 <dd className="mt-1 text-sm sm:text-base font-medium text-charcoal">{value}</dd>
               </div>
             ))}
@@ -68,7 +68,7 @@ export default function ServicePage({ params }: { params: Promise<{ service: str
         </div>
       )}
 
-      <section className="bg-soft-white py-12 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-3xl space-y-10">
           <div>
             <h2 className="font-serif text-2xl text-charcoal">{t("svcpage.includes")}</h2>

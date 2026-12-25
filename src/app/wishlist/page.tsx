@@ -48,7 +48,7 @@ function WishlistCard({ product }: { product: Product }) {
           <div className="w-full h-full flex items-center justify-center">
             <div className="text-center px-4">
               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mb-2" />
-              <p className="text-[9px] uppercase tracking-eyebrow text-warm-gray/40">
+              <p className="text-[11px] uppercase tracking-eyebrow text-warm-gray/40">
                 {product.title}
               </p>
               <div className="mx-auto w-12 h-[0.5px] bg-gradient-to-r from-transparent via-vermillion/20 to-transparent mt-2" />
@@ -78,7 +78,7 @@ function WishlistCard({ product }: { product: Product }) {
       </div>
 
       <div className="p-4 sm:p-5">
-        <p className="text-[9px] uppercase tracking-label text-warm-gray">
+        <p className="text-[11px] uppercase tracking-label text-warm-gray">
           {product.collection}
         </p>
         <h3 className="mt-1 font-sans font-medium text-base sm:text-lg text-charcoal">
@@ -118,7 +118,6 @@ export default function WishlistPage() {
       {/* Header */}
       <section className="bg-gradient-to-b from-cream-dark via-cream to-soft-white rice-paper px-4 sm:px-6 py-16 sm:py-20 text-center">
         <div className="mx-auto max-w-3xl">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             Saved items
           </p>
@@ -129,7 +128,7 @@ export default function WishlistPage() {
       </section>
 
       {/* Wishlist grid */}
-      <section className="bg-soft-white py-10 sm:py-16 px-4 sm:px-6">
+      <section className="bg-soft-white py-16 sm:py-20 px-4 sm:px-6">
         <div className="mx-auto max-w-6xl">
           {wishlistProducts.length > 0 ? (
             <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">

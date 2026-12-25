@@ -21,10 +21,9 @@ export default function TryOnGallery() {
   const { t } = useI18n();
 
   return (
-    <section className="bg-cream-dark py-14 sm:py-20 px-4 sm:px-6">
+    <section className="bg-cream-dark py-16 sm:py-20 px-4 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <AnimateOnScroll animation="fade-up" className="text-center">
-          <div className="mx-auto h-[2px] w-[60px] bg-gradient-to-r from-transparent via-vermillion/60 to-transparent mb-4" />
           <p className="eyebrow">
             {t("tryon.gallery.title")}
           </p>
